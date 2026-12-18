@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App and navigation -->
+    <string name="app_name">Council</string>
+    <string name="back">Back</string>
+    <!-- Back link above the title: arrow and the previous screen's name. The arrow mirrors itself in right-to-left languages. -->
+    <string name="back_to">"‹  %1$s"</string>
+    <string name="tab_ask">Ask</string>
+    <string name="tab_agents">Agents</string>
+    <string name="tab_history">History</string>
+    <!-- Spoken by TalkBack for the chosen tab or chip -->
+    <string name="selected_cd">%1$s, selected</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="saved">Saved</string>
+    <string name="delete">Delete</string>
+    <string name="remove">Remove</string>
+    <string name="change">Change</string>
+    <string name="clear">Clear</string>
+    <string name="copy">Copy</string>
+    <string name="share">Share</string>
+    <string name="loading">Loading…</string>
+    <string name="a11y_show_options">show options</string>
+
+    <!-- Default agents (the role is sent to the AI as the agent's instructions, and can be edited) -->
+    <string name="role_claude">Careful reasoner. Check facts, logic and edge cases; say plainly when something is uncertain.</string>
+    <string name="role_chatgpt">Practical generalist. Give clear, actionable answers with concrete steps or examples.</string>
+    <string name="role_gemini">Researcher. Bring broad knowledge, alternatives and trade-offs the others might miss.</string>
+    <string name="role_devil">Devil\'s advocate. Look for weaknesses and risks in the other answers.</string>
+    <string name="agent_n">Agent %1$d</string>
+    <string name="agent_default_name">Agent</string>
+    <!-- %1$s is a provider name such as "Claude (Anthropic)" -->
+    <string name="needs_key">Needs a %1$s key</string>
+    <string name="pick_model">Pick a model</string>
+
+    <!-- Ask screen -->
+    <string name="setup_title">Set up your agents</string>
+    <string name="setup_body">Add an API key for Claude, ChatGPT or Gemini. Every agent you turn on answers your question, reads the others\' answers and improves its own. Then one writes the best answer.</string>
+    <string name="setup_button">Set up agents</string>
+    <string name="welcome_title">Ask your council</string>
+    <!-- %1$s is a list of agent names, like "Claude, ChatGPT and Gemini" -->
+    <string name="welcome_many">%1$s answer, review each other, and agree on one best answer.</string>
+    <string name="welcome_one">%1$s will answer. Turn on more agents to let them discuss.</string>
+    <string name="try_asking">Try asking</string>
+    <string-array name="examples">
+        <item>Which is better for a product designer: a MacBook Air or a MacBook Pro?</item>
+        <item>Plan a 3-day trip to Goa on a ₹20,000 budget</item>
+        <item>Explain row-level security in Postgres with a simple example</item>
+        <item>Review this idea: an app that turns voice notes into tasks</item>
+    </string-array>
+    <string-array name="discussion_options">
+        <item>Answer only</item>
+        <item>1 review round</item>
+        <item>2 review rounds</item>
+    </string-array>
+    <string name="discussion_chip">"⇄  %1$s"</string>
+    <string name="discussion_cd">Discussion: %1$s. Tap to change</string>
+    <string name="discussion_title">Discussion</string>
+    <string name="final_by_chip">"★  Final by %1$s"</string>
+    <string name="final_by_cd">Final answer written by %1$s. Tap to change</string>
+    <string name="final_by_title">Final answer written by</string>
+    <string name="mic_cd">Speak your question</string>
+    <string name="hint_ask">Ask anything…</string>
+    <string name="hint_ask_another">Ask another question…</string>
+    <string name="stop">Stop</string>
+    <string name="ask_council">Ask the council</string>
+    <string name="stopped">Stopped</string>
+    <string name="no_speech">No speech recognition on this phone</string>
+    <string name="empty_question">Type or say a question first</string>
+
+    <!-- A discussion in progress -->
+    <string name="skipped">Skipped (no earlier answer)</string>
+    <string name="no_agent_answered">No agent could answer. Open the rounds to see why.</string>
+    <string name="judge_failed">%1$s couldn\'t write the final answer: %2$s</string>
+    <string name="went_wrong">Something went wrong: %1$s</string>
+    <string name="answering">Answering…</string>
+    <string name="reviewing">Reviewing…</string>
+    <string name="failed">Failed</string>
+    <!-- Time an agent took, in seconds -->
+    <string name="done_in">"✓  %1$.1f s"</string>
+    <string name="seconds">%1$.1f s</string>
+    <string name="working">working…</string>
+    <string name="judge_writing">"★  %1$s is writing the best answer…"</string>
+    <string name="writing_best">Writing the best answer from everyone\'s replies…</string>
+
+    <!-- Showing answers -->
+    <string name="best_answer">Best answer</string>
+    <string name="first_answers">First answers</string>
+    <string name="review_n">Review %1$d</string>
+    <string name="answer_from">Answer · %1$s</string>
+    <string name="best_answer_by">Best answer · by %1$s</string>
+    <string name="share_answer">Share answer</string>
+    <string name="copied_answer">Answer copied</string>
+    <string name="copied_answer_from">Copied %1$s\'s answer</string>
+    <string name="show_more">Show more</string>
+    <string name="show_less">Show less</string>
+    <string name="answer_title">Answer</string>
+
+    <!-- Reporting an answer -->
+    <string name="report">Report</string>
+    <string name="reported">Reported</string>
+    <string name="report_cd">Report %1$s\'s answer</string>
+    <string name="reported_cd">%1$s\'s answer reported</string>
+    <string name="report_question">What\'s wrong with this answer?</string>
+    <!-- Same reasons, same order, as REASONS in CouncilActivity (the English copy goes in the email) -->
+    <string-array name="report_reasons">
+        <item>Harmful or dangerous</item>
+        <item>Hateful or harassing</item>
+        <item>Sexual content</item>
+        <item>False or misleading</item>
+        <item>Something else</item>
+    </string-array>
+    <string name="report_confirm_title">Send this report?</string>
+    <string name="report_confirm_body">Your email app opens with a report to Council\'s developer: the reason, your question and this answer. You can read and change it before sending. Nothing is sent until you send it.</string>
+    <string name="write_email">Write email</string>
+    <string name="no_email_app">No email app found. The report is copied; paste it into an email.</string>
+
+    <!-- Agents screen -->
+    <string name="add_agent">"+  Add agent"</string>
+    <string name="api_keys">API keys</string>
+    <!-- %1$s is the last 4 characters of the key, like "…a1b2" -->
+    <string name="key_saved_as">"Saved  %1$s"</string>
+    <string name="key_not_added">Not added</string>
+    <string name="add_key">Add key</string>
+    <string name="keys_note">Keys are encrypted with this phone\'s secure hardware and never leave it, except to the provider they belong to. Tip: add a second agent from the same provider with a different role, like a devil\'s advocate.</string>
+    <string name="key_hint">Paste your API key</string>
+    <!-- %1$s is a website and menu, like "console.anthropic.com › API keys" -->
+    <string name="key_help">Get one at %1$s. Long-press the box to paste.</string>
+    <string name="key_title">%1$s key</string>
+    <string name="key_saved">Key saved</string>
+    <string name="key_removed">Key removed</string>
+    <string name="add_key_first">Add a %1$s key first</string>
+
+    <!-- Editing an agent -->
+    <string name="name">Name</string>
+    <string name="provider">Provider</string>
+    <string name="model">Model</string>
+    <string name="model_hint">Model name</string>
+    <string name="show_models">Show models for my key</string>
+    <string name="models_failed">Couldn\'t load models</string>
+    <string name="no_models">No chat models found for this key</string>
+    <string name="models_hint">Newest first. Tap one, then Save.</string>
+    <string name="role_label">Role: how this agent should think</string>
+    <string name="role_hint">For example: careful fact-checker</string>
+    <string name="delete_agent_title">Delete %1$s?</string>
+
+    <!-- History screen -->
+    <string name="history_empty_title">No questions yet</string>
+    <string name="history_empty_body">Your questions and the council\'s answers will show here. They\'re kept only on this phone.</string>
+    <string name="history_failed">failed</string>
+    <string name="clear_all">Clear all history</string>
+    <string name="clear_all_title">Clear all history?</string>
+    <string name="clear_all_body">This deletes every saved question and answer on this phone.</string>
+    <string name="history_tip">Tip: long-press a question to delete it.</string>
+    <string name="ask_again">Ask again</string>
+    <string name="delete_question_title">Delete this question?</string>
+
+    <!-- Errors from the AI providers -->
+    <string name="err_unknown_provider">Unknown provider</string>
+    <string name="err_timeout">Timed out waiting for the reply</string>
+    <string name="err_no_connection">No connection: %1$s</string>
+    <string name="err_unreadable">Couldn\'t read the reply (%1$s)</string>
+    <string name="err_claude_declined">Claude declined to answer this one</string>
+    <string name="err_chatgpt_declined">ChatGPT declined: %1$s</string>
+    <string name="err_gemini_blocked">Gemini blocked the question (%1$s)</string>
+    <string name="err_gemini_declined">Gemini declined to answer this one</string>
+    <string name="err_empty">Empty reply</string>
+    <string name="reply_cut_off">[Reply was cut off at the length limit]</string>
+    <string name="err_key_refused">Key not accepted (%1$d)</string>
+    <string name="err_model_not_found">Model not found (404)</string>
+    <string name="err_rate_limit">Rate limit or no credit left (429)</string>
+    <string name="err_provider">The provider had an error (%1$d)</string>
+    <string name="err_refused">Request refused (%1$d)</string>
+    <!-- An error, then the provider's own message (often in English) -->
+    <string name="err_with_detail">%1$s: %2$s</string>
+</resources>

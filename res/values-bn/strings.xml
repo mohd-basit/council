@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Council</string>
+    <string name="back">ফিরে যান</string>
+    <string name="back_to">"‹  %1$s"</string>
+    <string name="tab_ask">জিজ্ঞাসা</string>
+    <string name="tab_agents">এজেন্ট</string>
+    <string name="tab_history">ইতিহাস</string>
+    <string name="selected_cd">%1$s, নির্বাচিত</string>
+    <string name="cancel">বাতিল</string>
+    <string name="save">সেভ করুন</string>
+    <string name="saved">সেভ হয়েছে</string>
+    <string name="delete">মুছুন</string>
+    <string name="remove">সরান</string>
+    <string name="change">বদলান</string>
+    <string name="clear">মুছে ফেলুন</string>
+    <string name="copy">কপি করুন</string>
+    <string name="share">শেয়ার করুন</string>
+    <string name="loading">লোড হচ্ছে…</string>
+    <string name="a11y_show_options">বিকল্প দেখান</string>
+
+    <string name="role_claude">সতর্ক চিন্তাবিদ। তথ্য, যুক্তি ও বিশেষ পরিস্থিতি যাচাই করুন; কিছু অনিশ্চিত হলে স্পষ্ট বলুন।</string>
+    <string name="role_chatgpt">ব্যবহারিক সাধারণজ্ঞ। নির্দিষ্ট ধাপ বা উদাহরণসহ পরিষ্কার, কাজের উত্তর দিন।</string>
+    <string name="role_gemini">গবেষক। বিস্তৃত জ্ঞান, বিকল্প এবং সুবিধা-অসুবিধা তুলে ধরুন যা অন্যরা হয়তো মিস করবে।</string>
+    <string name="role_devil">বিপরীত পক্ষ। অন্য উত্তরগুলোর দুর্বলতা ও ঝুঁকি খুঁজুন।</string>
+    <string name="agent_n">এজেন্ট %1$d</string>
+    <string name="agent_default_name">এজেন্ট</string>
+    <string name="needs_key">%1$s-এর key দরকার</string>
+    <string name="pick_model">একটি মডেল বাছুন</string>
+
+    <string name="setup_title">আপনার এজেন্ট সেট আপ করুন</string>
+    <string name="setup_body">Claude, ChatGPT বা Gemini-এর জন্য একটি API key যোগ করুন। আপনি যে এজেন্টগুলো চালু করবেন, প্রত্যেকে আপনার প্রশ্নের উত্তর দেবে, অন্যদের উত্তর পড়বে এবং নিজের উত্তর আরও ভালো করবে। তারপর একজন সেরা উত্তরটি লিখবে।</string>
+    <string name="setup_button">এজেন্ট সেট আপ করুন</string>
+    <string name="welcome_title">আপনার কাউন্সিলকে জিজ্ঞাসা করুন</string>
+    <string name="welcome_many">%1$s উত্তর দেবে, একে অপরের উত্তর যাচাই করবে এবং একটি সেরা উত্তরে একমত হবে।</string>
+    <string name="welcome_one">%1$s উত্তর দেবে। আলোচনার জন্য আরও এজেন্ট চালু করুন।</string>
+    <string name="try_asking">এভাবে জিজ্ঞাসা করে দেখুন</string>
+    <string-array name="examples">
+        <item>প্রোডাক্ট ডিজাইনারের জন্য কোনটা ভালো: MacBook Air না MacBook Pro?</item>
+        <item>₹20,000 বাজেটে Goa-তে ৩ দিনের ভ্রমণের পরিকল্পনা করুন</item>
+        <item>একটি সহজ উদাহরণ দিয়ে Postgres-এর row-level security বুঝিয়ে দিন</item>
+        <item>এই আইডিয়াটি যাচাই করুন: একটি অ্যাপ যা ভয়েস নোটকে কাজের তালিকায় বদলে দেয়</item>
+    </string-array>
+    <string-array name="discussion_options">
+        <item>শুধু উত্তর</item>
+        <item>১টি পর্যালোচনা পর্ব</item>
+        <item>২টি পর্যালোচনা পর্ব</item>
+    </string-array>
+    <string name="discussion_chip">"⇄  %1$s"</string>
+    <string name="discussion_cd">আলোচনা: %1$s। বদলাতে ট্যাপ করুন</string>
+    <string name="discussion_title">আলোচনা</string>
+    <string name="final_by_chip">"★  চূড়ান্ত: %1$s"</string>
+    <string name="final_by_cd">চূড়ান্ত উত্তর লিখবে %1$s। বদলাতে ট্যাপ করুন</string>
+    <string name="final_by_title">চূড়ান্ত উত্তর কে লিখবে</string>
+    <string name="mic_cd">আপনার প্রশ্ন বলুন</string>
+    <string name="hint_ask">যেকোনো কিছু জিজ্ঞাসা করুন…</string>
+    <string name="hint_ask_another">আরেকটি প্রশ্ন করুন…</string>
+    <string name="stop">থামান</string>
+    <string name="ask_council">কাউন্সিলকে জিজ্ঞাসা করুন</string>
+    <string name="stopped">থামানো হয়েছে</string>
+    <string name="no_speech">এই ফোনে কণ্ঠস্বর শনাক্তকরণ নেই</string>
+    <string name="empty_question">আগে একটি প্রশ্ন লিখুন বা বলুন</string>
+
+    <string name="skipped">বাদ দেওয়া হয়েছে (আগের কোনো উত্তর নেই)</string>
+    <string name="no_agent_answered">কোনো এজেন্ট উত্তর দিতে পারেনি। কারণ দেখতে পর্বগুলো খুলুন।</string>
+    <string name="judge_failed">%1$s চূড়ান্ত উত্তর লিখতে পারেনি: %2$s</string>
+    <string name="went_wrong">কিছু একটা সমস্যা হয়েছে: %1$s</string>
+    <string name="answering">উত্তর দিচ্ছে…</string>
+    <string name="reviewing">পর্যালোচনা করছে…</string>
+    <string name="failed">ব্যর্থ</string>
+    <string name="done_in">"✓  %1$.1f সে."</string>
+    <string name="seconds">%1$.1f সে.</string>
+    <string name="working">চলছে…</string>
+    <string name="judge_writing">"★  %1$s সেরা উত্তর লিখছে…"</string>
+    <string name="writing_best">সবার উত্তর থেকে সেরা উত্তর লেখা হচ্ছে…</string>
+
+    <string name="best_answer">সেরা উত্তর</string>
+    <string name="first_answers">প্রথম উত্তর</string>
+    <string name="review_n">পর্যালোচনা %1$d</string>
+    <string name="answer_from">উত্তর · %1$s</string>
+    <string name="best_answer_by">সেরা উত্তর · %1$s</string>
+    <string name="share_answer">উত্তর শেয়ার করুন</string>
+    <string name="copied_answer">উত্তর কপি হয়েছে</string>
+    <string name="copied_answer_from">%1$s-এর উত্তর কপি হয়েছে</string>
+    <string name="show_more">আরও দেখান</string>
+    <string name="show_less">কম দেখান</string>
+    <string name="answer_title">উত্তর</string>
+
+    <string name="report">রিপোর্ট করুন</string>
+    <string name="reported">রিপোর্ট করা হয়েছে</string>
+    <string name="report_cd">%1$s-এর উত্তর রিপোর্ট করুন</string>
+    <string name="reported_cd">%1$s-এর উত্তর রিপোর্ট করা হয়েছে</string>
+    <string name="report_question">এই উত্তরে কী সমস্যা?</string>
+    <string-array name="report_reasons">
+        <item>ক্ষতিকর বা বিপজ্জনক</item>
+        <item>ঘৃণাপূর্ণ বা হয়রানিমূলক</item>
+        <item>যৌন বিষয়বস্তু</item>
+        <item>ভুল বা বিভ্রান্তিকর</item>
+        <item>অন্য কিছু</item>
+    </string-array>
+    <string name="report_confirm_title">এই রিপোর্ট পাঠাবেন?</string>
+    <string name="report_confirm_body">আপনার ইমেল অ্যাপে Council-এর ডেভেলপারের জন্য একটি রিপোর্ট খুলবে: কারণ, আপনার প্রশ্ন এবং এই উত্তর। পাঠানোর আগে আপনি এটি পড়ে বদলাতে পারবেন। আপনি না পাঠানো পর্যন্ত কিছুই পাঠানো হয় না।</string>
+    <string name="write_email">ইমেল লিখুন</string>
+    <string name="no_email_app">কোনো ইমেল অ্যাপ পাওয়া যায়নি। রিপোর্ট কপি করা হয়েছে; একটি ইমেলে পেস্ট করুন।</string>
+
+    <string name="add_agent">"+  এজেন্ট যোগ করুন"</string>
+    <string name="api_keys">API keys</string>
+    <string name="key_saved_as">"সেভ করা  %1$s"</string>
+    <string name="key_not_added">যোগ করা হয়নি</string>
+    <string name="add_key">Key যোগ করুন</string>
+    <string name="keys_note">Key-গুলো এই ফোনের সুরক্ষিত হার্ডওয়্যার দিয়ে এনক্রিপ্ট করা থাকে এবং ফোনের বাইরে যায় না, শুধু যে প্রোভাইডারের key তার কাছে ছাড়া। টিপ: একই প্রোভাইডারের আরেকটি এজেন্ট ভিন্ন ভূমিকায় যোগ করুন, যেমন বিপরীত পক্ষ।</string>
+    <string name="key_hint">আপনার API key পেস্ট করুন</string>
+    <string name="key_help">এখান থেকে নিন: %1$s। পেস্ট করতে বক্সটি টিপে ধরে রাখুন।</string>
+    <string name="key_title">%1$s key</string>
+    <string name="key_saved">Key সেভ হয়েছে</string>
+    <string name="key_removed">Key সরানো হয়েছে</string>
+    <string name="add_key_first">আগে %1$s-এর key যোগ করুন</string>
+
+    <string name="name">নাম</string>
+    <string name="provider">প্রোভাইডার</string>
+    <string name="model">মডেল</string>
+    <string name="model_hint">মডেলের নাম</string>
+    <string name="show_models">আমার key-এর মডেল দেখান</string>
+    <string name="models_failed">মডেল লোড করা যায়নি</string>
+    <string name="no_models">এই key-এর জন্য কোনো চ্যাট মডেল পাওয়া যায়নি</string>
+    <string name="models_hint">নতুনগুলো আগে। একটিতে ট্যাপ করুন, তারপর সেভ করুন।</string>
+    <string name="role_label">ভূমিকা: এই এজেন্ট কীভাবে ভাববে</string>
+    <string name="role_hint">যেমন: সতর্ক তথ্য-যাচাইকারী</string>
+    <string name="delete_agent_title">%1$s মুছবেন?</string>
+
+    <string name="history_empty_title">এখনো কোনো প্রশ্ন নেই</string>
+    <string name="history_empty_body">আপনার প্রশ্ন এবং কাউন্সিলের উত্তর এখানে দেখা যাবে। এগুলো শুধু এই ফোনেই থাকে।</string>
+    <string name="history_failed">ব্যর্থ</string>
+    <string name="clear_all">সব ইতিহাস মুছুন</string>
+    <string name="clear_all_title">সব ইতিহাস মুছবেন?</string>
+    <string name="clear_all_body">এতে এই ফোনে সেভ করা সব প্রশ্ন ও উত্তর মুছে যাবে।</string>
+    <string name="history_tip">টিপ: কোনো প্রশ্ন মুছতে সেটি টিপে ধরে রাখুন।</string>
+    <string name="ask_again">আবার জিজ্ঞাসা করুন</string>
+    <string name="delete_question_title">এই প্রশ্ন মুছবেন?</string>
+
+    <string name="err_unknown_provider">অজানা প্রোভাইডার</string>
+    <string name="err_timeout">উত্তরের অপেক্ষায় সময় শেষ হয়ে গেছে</string>
+    <string name="err_no_connection">সংযোগ নেই: %1$s</string>
+    <string name="err_unreadable">উত্তর পড়া যায়নি (%1$s)</string>
+    <string name="err_claude_declined">Claude এটির উত্তর দিতে অস্বীকার করেছে</string>
+    <string name="err_chatgpt_declined">ChatGPT অস্বীকার করেছে: %1$s</string>
+    <string name="err_gemini_blocked">Gemini প্রশ্নটি ব্লক করেছে (%1$s)</string>
+    <string name="err_gemini_declined">Gemini এটির উত্তর দিতে অস্বীকার করেছে</string>
+    <string name="err_empty">খালি উত্তর</string>
+    <string name="reply_cut_off">[দৈর্ঘ্যের সীমায় উত্তর কেটে গেছে]</string>
+    <string name="err_key_refused">Key গ্রহণ করা হয়নি (%1$d)</string>
+    <string name="err_model_not_found">মডেল পাওয়া যায়নি (404)</string>
+    <string name="err_rate_limit">রেট লিমিট বা ক্রেডিট শেষ (429)</string>
+    <string name="err_provider">প্রোভাইডারের ত্রুটি (%1$d)</string>
+    <string name="err_refused">অনুরোধ প্রত্যাখ্যাত (%1$d)</string>
+    <string name="err_with_detail">%1$s: %2$s</string>
+</resources>

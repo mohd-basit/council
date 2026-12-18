@@ -1,0 +1,16 @@
+# build output
+build/
+build-*/
+build[0-9]*/
+.gradle/
+.cxx/
+*.apk
+*.aab
+*.idx
+# local machine and secrets
+local.properties
+*.jks
+*.keystore
+.kspass
+keys/
+.DS_Store

@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Council</string>
+    <string name="back">मागे</string>
+    <string name="back_to">"‹  %1$s"</string>
+    <string name="tab_ask">विचारा</string>
+    <string name="tab_agents">एजंट</string>
+    <string name="tab_history">इतिहास</string>
+    <string name="selected_cd">%1$s, निवडले</string>
+    <string name="cancel">रद्द करा</string>
+    <string name="save">सेव्ह करा</string>
+    <string name="saved">सेव्ह झाले</string>
+    <string name="delete">हटवा</string>
+    <string name="remove">काढा</string>
+    <string name="change">बदला</string>
+    <string name="clear">साफ करा</string>
+    <string name="copy">कॉपी करा</string>
+    <string name="share">शेअर करा</string>
+    <string name="loading">लोड होत आहे…</string>
+    <string name="a11y_show_options">पर्याय दाखवा</string>
+
+    <string name="role_claude">काळजीपूर्वक विचार करणारा. तथ्ये, तर्क आणि विशेष परिस्थिती तपासा; एखादी गोष्ट निश्चित नसेल तर स्पष्ट सांगा.</string>
+    <string name="role_chatgpt">व्यावहारिक जाणकार. ठोस पायऱ्या किंवा उदाहरणांसह स्पष्ट, उपयोगी उत्तरे द्या.</string>
+    <string name="role_gemini">संशोधक. व्यापक माहिती, पर्याय आणि फायदे-तोटे मांडा जे इतरांकडून सुटू शकतात.</string>
+    <string name="role_devil">विरोधी बाजू. इतर उत्तरांमधील कमकुवत बाजू आणि धोके शोधा.</string>
+    <string name="agent_n">एजंट %1$d</string>
+    <string name="agent_default_name">एजंट</string>
+    <string name="needs_key">%1$s ची key हवी</string>
+    <string name="pick_model">मॉडेल निवडा</string>
+
+    <string name="setup_title">तुमचे एजंट सेट करा</string>
+    <string name="setup_body">Claude, ChatGPT किंवा Gemini साठी API key जोडा. तुम्ही सुरू केलेला प्रत्येक एजंट तुमच्या प्रश्नाचे उत्तर देतो, इतरांची उत्तरे वाचतो आणि स्वतःचे उत्तर सुधारतो. मग त्यांपैकी एक सर्वोत्तम उत्तर लिहितो.</string>
+    <string name="setup_button">एजंट सेट करा</string>
+    <string name="welcome_title">तुमच्या कौन्सिलला विचारा</string>
+    <string name="welcome_many">%1$s उत्तर देतील, एकमेकांची उत्तरे तपासतील आणि एका सर्वोत्तम उत्तरावर सहमत होतील.</string>
+    <string name="welcome_one">%1$s उत्तर देईल. चर्चेसाठी आणखी एजंट सुरू करा.</string>
+    <string name="try_asking">असे विचारून पाहा</string>
+    <string-array name="examples">
+        <item>प्रॉडक्ट डिझायनरसाठी काय चांगले: MacBook Air की MacBook Pro?</item>
+        <item>₹20,000 च्या बजेटमध्ये Goa ची 3 दिवसांची सहल आखा</item>
+        <item>Postgres मधील row-level security सोप्या उदाहरणाने समजावून सांगा</item>
+        <item>या कल्पनेचे परीक्षण करा: व्हॉइस नोट्सचे कामांमध्ये रूपांतर करणारे ॲप</item>
+    </string-array>
+    <string-array name="discussion_options">
+        <item>फक्त उत्तर</item>
+        <item>1 परीक्षण फेरी</item>
+        <item>2 परीक्षण फेऱ्या</item>
+    </string-array>
+    <string name="discussion_chip">"⇄  %1$s"</string>
+    <string name="discussion_cd">चर्चा: %1$s. बदलण्यासाठी टॅप करा</string>
+    <string name="discussion_title">चर्चा</string>
+    <string name="final_by_chip">"★  अंतिम: %1$s"</string>
+    <string name="final_by_cd">अंतिम उत्तर %1$s लिहील. बदलण्यासाठी टॅप करा</string>
+    <string name="final_by_title">अंतिम उत्तर कोण लिहील</string>
+    <string name="mic_cd">तुमचा प्रश्न बोला</string>
+    <string name="hint_ask">काहीही विचारा…</string>
+    <string name="hint_ask_another">आणखी एक प्रश्न विचारा…</string>
+    <string name="stop">थांबवा</string>
+    <string name="ask_council">कौन्सिलला विचारा</string>
+    <string name="stopped">थांबवले</string>
+    <string name="no_speech">या फोनवर आवाज ओळखण्याची सुविधा नाही</string>
+    <string name="empty_question">आधी प्रश्न टाइप करा किंवा बोला</string>
+
+    <string name="skipped">वगळले (आधीचे उत्तर नाही)</string>
+    <string name="no_agent_answered">कोणताही एजंट उत्तर देऊ शकला नाही. कारण पाहण्यासाठी फेऱ्या उघडा.</string>
+    <string name="judge_failed">%1$s अंतिम उत्तर लिहू शकला नाही: %2$s</string>
+    <string name="went_wrong">काहीतरी चुकले: %1$s</string>
+    <string name="answering">उत्तर देत आहे…</string>
+    <string name="reviewing">परीक्षण करत आहे…</string>
+    <string name="failed">अयशस्वी</string>
+    <string name="done_in">"✓  %1$.1f से."</string>
+    <string name="seconds">%1$.1f से.</string>
+    <string name="working">काम सुरू…</string>
+    <string name="judge_writing">"★  %1$s सर्वोत्तम उत्तर लिहित आहे…"</string>
+    <string name="writing_best">सर्वांच्या उत्तरांमधून सर्वोत्तम उत्तर लिहिले जात आहे…</string>
+
+    <string name="best_answer">सर्वोत्तम उत्तर</string>
+    <string name="first_answers">पहिली उत्तरे</string>
+    <string name="review_n">परीक्षण %1$d</string>
+    <string name="answer_from">उत्तर · %1$s</string>
+    <string name="best_answer_by">सर्वोत्तम उत्तर · %1$s</string>
+    <string name="share_answer">उत्तर शेअर करा</string>
+    <string name="copied_answer">उत्तर कॉपी झाले</string>
+    <string name="copied_answer_from">%1$s चे उत्तर कॉपी झाले</string>
+    <string name="show_more">आणखी दाखवा</string>
+    <string name="show_less">कमी दाखवा</string>
+    <string name="answer_title">उत्तर</string>
+
+    <string name="report">तक्रार करा</string>
+    <string name="reported">तक्रार केली</string>
+    <string name="report_cd">%1$s च्या उत्तराची तक्रार करा</string>
+    <string name="reported_cd">%1$s च्या उत्तराची तक्रार केली</string>
+    <string name="report_question">या उत्तरात काय चुकीचे आहे?</string>
+    <string-array name="report_reasons">
+        <item>हानिकारक किंवा धोकादायक</item>
+        <item>द्वेषपूर्ण किंवा त्रास देणारे</item>
+        <item>लैंगिक मजकूर</item>
+        <item>खोटे किंवा दिशाभूल करणारे</item>
+        <item>दुसरे काहीतरी</item>
+    </string-array>
+    <string name="report_confirm_title">ही तक्रार पाठवायची?</string>
+    <string name="report_confirm_body">तुमचे ईमेल ॲप Council च्या डेव्हलपरसाठी एका तक्रारीसह उघडेल: कारण, तुमचा प्रश्न आणि हे उत्तर. पाठवण्यापूर्वी तुम्ही ते वाचू आणि बदलू शकता. तुम्ही पाठवेपर्यंत काहीही पाठवले जात नाही.</string>
+    <string name="write_email">ईमेल लिहा</string>
+    <string name="no_email_app">कोणतेही ईमेल ॲप सापडले नाही. तक्रार कॉपी झाली आहे; ती ईमेलमध्ये पेस्ट करा.</string>
+
+    <string name="add_agent">"+  एजंट जोडा"</string>
+    <string name="api_keys">API keys</string>
+    <string name="key_saved_as">"सेव्ह केली  %1$s"</string>
+    <string name="key_not_added">जोडलेली नाही</string>
+    <string name="add_key">Key जोडा</string>
+    <string name="keys_note">Keys या फोनच्या सुरक्षित हार्डवेअरने एन्क्रिप्ट केल्या जातात आणि फोनबाहेर जात नाहीत, फक्त ज्या प्रोव्हायडरच्या आहेत त्यांच्याकडेच जातात. टीप: त्याच प्रोव्हायडरचा दुसरा एजंट वेगळ्या भूमिकेसह जोडा, उदा. विरोधी बाजू.</string>
+    <string name="key_hint">तुमची API key पेस्ट करा</string>
+    <string name="key_help">येथून मिळवा: %1$s. पेस्ट करण्यासाठी बॉक्स दाबून ठेवा.</string>
+    <string name="key_title">%1$s key</string>
+    <string name="key_saved">Key सेव्ह झाली</string>
+    <string name="key_removed">Key काढली</string>
+    <string name="add_key_first">आधी %1$s ची key जोडा</string>
+
+    <string name="name">नाव</string>
+    <string name="provider">प्रोव्हायडर</string>
+    <string name="model">मॉडेल</string>
+    <string name="model_hint">मॉडेलचे नाव</string>
+    <string name="show_models">माझ्या key ची मॉडेल दाखवा</string>
+    <string name="models_failed">मॉडेल लोड करता आली नाहीत</string>
+    <string name="no_models">या key साठी कोणतेही चॅट मॉडेल सापडले नाही</string>
+    <string name="models_hint">नवीन आधी. एकावर टॅप करा, मग सेव्ह करा.</string>
+    <string name="role_label">भूमिका: या एजंटने कसा विचार करावा</string>
+    <string name="role_hint">उदाहरणार्थ: काळजीपूर्वक तथ्य-तपासणी करणारा</string>
+    <string name="delete_agent_title">%1$s हटवायचा?</string>
+
+    <string name="history_empty_title">अजून प्रश्न नाहीत</string>
+    <string name="history_empty_body">तुमचे प्रश्न आणि कौन्सिलची उत्तरे येथे दिसतील. ती फक्त या फोनवरच ठेवली जातात.</string>
+    <string name="history_failed">अयशस्वी</string>
+    <string name="clear_all">सर्व इतिहास साफ करा</string>
+    <string name="clear_all_title">सर्व इतिहास साफ करायचा?</string>
+    <string name="clear_all_body">यामुळे या फोनवरील प्रत्येक सेव्ह केलेला प्रश्न आणि उत्तर हटवले जाईल.</string>
+    <string name="history_tip">टीप: प्रश्न हटवण्यासाठी तो दाबून ठेवा.</string>
+    <string name="ask_again">पुन्हा विचारा</string>
+    <string name="delete_question_title">हा प्रश्न हटवायचा?</string>
+
+    <string name="err_unknown_provider">अज्ञात प्रोव्हायडर</string>
+    <string name="err_timeout">उत्तराची वाट पाहताना वेळ संपली</string>
+    <string name="err_no_connection">कनेक्शन नाही: %1$s</string>
+    <string name="err_unreadable">उत्तर वाचता आले नाही (%1$s)</string>
+    <string name="err_claude_declined">Claude ने याचे उत्तर देण्यास नकार दिला</string>
+    <string name="err_chatgpt_declined">ChatGPT ने नकार दिला: %1$s</string>
+    <string name="err_gemini_blocked">Gemini ने प्रश्न ब्लॉक केला (%1$s)</string>
+    <string name="err_gemini_declined">Gemini ने याचे उत्तर देण्यास नकार दिला</string>
+    <string name="err_empty">रिकामे उत्तर</string>
+    <string name="reply_cut_off">[लांबीच्या मर्यादेमुळे उत्तर अर्धवट राहिले]</string>
+    <string name="err_key_refused">Key स्वीकारली नाही (%1$d)</string>
+    <string name="err_model_not_found">मॉडेल सापडले नाही (404)</string>
+    <string name="err_rate_limit">रेट लिमिट गाठली किंवा क्रेडिट संपले (429)</string>
+    <string name="err_provider">प्रोव्हायडरकडे त्रुटी आली (%1$d)</string>
+    <string name="err_refused">विनंती नाकारली (%1$d)</string>
+    <string name="err_with_detail">%1$s: %2$s</string>
+</resources>

@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Council</string>
+    <string name="back">返回</string>
+    <string name="back_to">"‹  %1$s"</string>
+    <string name="tab_ask">提问</string>
+    <string name="tab_agents">智能体</string>
+    <string name="tab_history">历史记录</string>
+    <string name="selected_cd">%1$s，已选择</string>
+    <string name="cancel">取消</string>
+    <string name="save">保存</string>
+    <string name="saved">已保存</string>
+    <string name="delete">删除</string>
+    <string name="remove">移除</string>
+    <string name="change">更改</string>
+    <string name="clear">清除</string>
+    <string name="copy">复制</string>
+    <string name="share">分享</string>
+    <string name="loading">正在加载…</string>
+    <string name="a11y_show_options">显示选项</string>
+
+    <string name="role_claude">严谨的思考者。核查事实、逻辑和特殊情况；有不确定的地方要直说。</string>
+    <string name="role_chatgpt">务实的通才。给出清晰、可操作的回答，并附上具体步骤或示例。</string>
+    <string name="role_gemini">研究者。提供广博的知识、其他方案以及其他回答可能忽略的利弊权衡。</string>
+    <string name="role_devil">唱反调的人。找出其他回答中的弱点和风险。</string>
+    <string name="agent_n">智能体 %1$d</string>
+    <string name="agent_default_name">智能体</string>
+    <string name="needs_key">需要 %1$s 密钥</string>
+    <string name="pick_model">请选择模型</string>
+
+    <string name="setup_title">设置你的智能体</string>
+    <string name="setup_body">为 Claude、ChatGPT 或 Gemini 添加 API 密钥。你开启的每个智能体都会回答你的问题，阅读其他智能体的回答并改进自己的回答，最后由其中一个写出最佳答案。</string>
+    <string name="setup_button">设置智能体</string>
+    <string name="welcome_title">向你的 Council 提问</string>
+    <string name="welcome_many">%1$s 会分别回答、互相评审，并商定一个最佳答案。</string>
+    <string name="welcome_one">%1$s 会回答。开启更多智能体即可让它们讨论。</string>
+    <string name="try_asking">试试这样问</string>
+    <string-array name="examples">
+        <item>对产品设计师来说，MacBook Air 和 MacBook Pro 哪个更好？</item>
+        <item>用 ₹20,000 的预算规划一次 3 天的 Goa 之旅</item>
+        <item>用简单的例子解释 Postgres 中的行级安全</item>
+        <item>评估这个想法：一款把语音备忘录变成待办事项的应用</item>
+    </string-array>
+    <string-array name="discussion_options">
+        <item>仅回答</item>
+        <item>1 轮评审</item>
+        <item>2 轮评审</item>
+    </string-array>
+    <string name="discussion_chip">"⇄  %1$s"</string>
+    <string name="discussion_cd">讨论：%1$s。点按即可更改</string>
+    <string name="discussion_title">讨论</string>
+    <string name="final_by_chip">"★  最终答案：%1$s"</string>
+    <string name="final_by_cd">最终答案由 %1$s 撰写。点按即可更改</string>
+    <string name="final_by_title">最终答案撰写者</string>
+    <string name="mic_cd">说出你的问题</string>
+    <string name="hint_ask">随便问点什么…</string>
+    <string name="hint_ask_another">再问一个问题…</string>
+    <string name="stop">停止</string>
+    <string name="ask_council">向 Council 提问</string>
+    <string name="stopped">已停止</string>
+    <string name="no_speech">此手机不支持语音识别</string>
+    <string name="empty_question">请先输入或说出问题</string>
+
+    <string name="skipped">已跳过（之前没有回答）</string>
+    <string name="no_agent_answered">没有智能体能够回答。打开各轮查看原因。</string>
+    <string name="judge_failed">%1$s 未能写出最终答案：%2$s</string>
+    <string name="went_wrong">出了点问题：%1$s</string>
+    <string name="answering">正在回答…</string>
+    <string name="reviewing">正在评审…</string>
+    <string name="failed">失败</string>
+    <string name="done_in">"✓  %1$.1f 秒"</string>
+    <string name="seconds">%1$.1f 秒</string>
+    <string name="working">处理中…</string>
+    <string name="judge_writing">"★  %1$s 正在撰写最佳答案…"</string>
+    <string name="writing_best">正在根据所有人的回复撰写最佳答案…</string>
+
+    <string name="best_answer">最佳答案</string>
+    <string name="first_answers">初始回答</string>
+    <string name="review_n">评审 %1$d</string>
+    <string name="answer_from">回答 · %1$s</string>
+    <string name="best_answer_by">最佳答案 · %1$s</string>
+    <string name="share_answer">分享答案</string>
+    <string name="copied_answer">已复制答案</string>
+    <string name="copied_answer_from">已复制 %1$s 的回答</string>
+    <string name="show_more">展开</string>
+    <string name="show_less">收起</string>
+    <string name="answer_title">答案</string>
+
+    <string name="report">举报</string>
+    <string name="reported">已举报</string>
+    <string name="report_cd">举报 %1$s 的回答</string>
+    <string name="reported_cd">已举报 %1$s 的回答</string>
+    <string name="report_question">这个回答有什么问题？</string>
+    <string-array name="report_reasons">
+        <item>有害或危险</item>
+        <item>仇恨或骚扰</item>
+        <item>色情内容</item>
+        <item>虚假或误导</item>
+        <item>其他</item>
+    </string-array>
+    <string name="report_confirm_title">要发送此举报吗？</string>
+    <string name="report_confirm_body">你的电子邮件应用会打开一封发给 Council 开发者的举报邮件，包含原因、你的问题和这个回答。发送前你可以阅读并修改。在你发送之前不会发出任何内容。</string>
+    <string name="write_email">写邮件</string>
+    <string name="no_email_app">未找到电子邮件应用。举报内容已复制，请粘贴到邮件中。</string>
+
+    <string name="add_agent">"+  添加智能体"</string>
+    <string name="api_keys">API 密钥</string>
+    <string name="key_saved_as">"已保存  %1$s"</string>
+    <string name="key_not_added">未添加</string>
+    <string name="add_key">添加密钥</string>
+    <string name="keys_note">密钥由此手机的安全硬件加密，除了发送给所属的服务商外，绝不会离开手机。提示：可以添加一个来自同一服务商、角色不同的智能体，比如唱反调的人。</string>
+    <string name="key_hint">粘贴你的 API 密钥</string>
+    <string name="key_help">可在 %1$s 获取。长按输入框即可粘贴。</string>
+    <string name="key_title">%1$s 密钥</string>
+    <string name="key_saved">密钥已保存</string>
+    <string name="key_removed">密钥已移除</string>
+    <string name="add_key_first">请先添加 %1$s 密钥</string>
+
+    <string name="name">名称</string>
+    <string name="provider">服务商</string>
+    <string name="model">模型</string>
+    <string name="model_hint">模型名称</string>
+    <string name="show_models">显示我的密钥可用的模型</string>
+    <string name="models_failed">无法加载模型</string>
+    <string name="no_models">此密钥没有可用的聊天模型</string>
+    <string name="models_hint">最新的在前。点按一个，然后保存。</string>
+    <string name="role_label">角色：这个智能体应该如何思考</string>
+    <string name="role_hint">例如：严谨的事实核查员</string>
+    <string name="delete_agent_title">要删除 %1$s 吗？</string>
+
+    <string name="history_empty_title">还没有问题</string>
+    <string name="history_empty_body">你的问题和 Council 的回答会显示在这里，且仅保存在此手机上。</string>
+    <string name="history_failed">失败</string>
+    <string name="clear_all">清除所有历史记录</string>
+    <string name="clear_all_title">要清除所有历史记录吗？</string>
+    <string name="clear_all_body">这会删除此手机上保存的所有问题和答案。</string>
+    <string name="history_tip">提示：长按问题即可删除。</string>
+    <string name="ask_again">再问一次</string>
+    <string name="delete_question_title">要删除这个问题吗？</string>
+
+    <string name="err_unknown_provider">未知的服务商</string>
+    <string name="err_timeout">等待回复超时</string>
+    <string name="err_no_connection">无网络连接：%1$s</string>
+    <string name="err_unreadable">无法读取回复（%1$s）</string>
+    <string name="err_claude_declined">Claude 拒绝回答这个问题</string>
+    <string name="err_chatgpt_declined">ChatGPT 拒绝回答：%1$s</string>
+    <string name="err_gemini_blocked">Gemini 屏蔽了这个问题（%1$s）</string>
+    <string name="err_gemini_declined">Gemini 拒绝回答这个问题</string>
+    <string name="err_empty">回复为空</string>
+    <string name="reply_cut_off">[回复因长度限制被截断]</string>
+    <string name="err_key_refused">密钥未被接受（%1$d）</string>
+    <string name="err_model_not_found">找不到模型（404）</string>
+    <string name="err_rate_limit">达到速率限制或额度已用完（429）</string>
+    <string name="err_provider">服务商出错（%1$d）</string>
+    <string name="err_refused">请求被拒绝（%1$d）</string>
+    <string name="err_with_detail">%1$s：%2$s</string>
+</resources>

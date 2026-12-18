@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Council</string>
+    <string name="back">Quay lại</string>
+    <string name="back_to">"‹  %1$s"</string>
+    <string name="tab_ask">Hỏi</string>
+    <string name="tab_agents">Tác tử</string>
+    <string name="tab_history">Lịch sử</string>
+    <string name="selected_cd">%1$s, đã chọn</string>
+    <string name="cancel">Hủy</string>
+    <string name="save">Lưu</string>
+    <string name="saved">Đã lưu</string>
+    <string name="delete">Xóa</string>
+    <string name="remove">Gỡ bỏ</string>
+    <string name="change">Thay đổi</string>
+    <string name="clear">Xóa</string>
+    <string name="copy">Sao chép</string>
+    <string name="share">Chia sẻ</string>
+    <string name="loading">Đang tải…</string>
+    <string name="a11y_show_options">hiện tùy chọn</string>
+
+    <string name="role_claude">Người suy luận cẩn thận. Kiểm tra dữ kiện, lập luận và các trường hợp đặc biệt; nói rõ khi điều gì đó chưa chắc chắn.</string>
+    <string name="role_chatgpt">Người đa năng thực tế. Đưa ra câu trả lời rõ ràng, làm được ngay, kèm các bước hoặc ví dụ cụ thể.</string>
+    <string name="role_gemini">Nhà nghiên cứu. Mang đến kiến thức rộng, các phương án khác và những đánh đổi mà người khác có thể bỏ sót.</string>
+    <string name="role_devil">Người phản biện. Tìm điểm yếu và rủi ro trong các câu trả lời khác.</string>
+    <string name="agent_n">Tác tử %1$d</string>
+    <string name="agent_default_name">Tác tử</string>
+    <string name="needs_key">Cần khóa %1$s</string>
+    <string name="pick_model">Chọn một mô hình</string>
+
+    <string name="setup_title">Thiết lập tác tử</string>
+    <string name="setup_body">Thêm khóa API cho Claude, ChatGPT hoặc Gemini. Mỗi tác tử bạn bật sẽ trả lời câu hỏi, đọc câu trả lời của các tác tử khác và cải thiện câu trả lời của mình. Sau đó một tác tử viết câu trả lời tốt nhất.</string>
+    <string name="setup_button">Thiết lập tác tử</string>
+    <string name="welcome_title">Hỏi hội đồng của bạn</string>
+    <string name="welcome_many">%1$s sẽ trả lời, nhận xét lẫn nhau và thống nhất một câu trả lời tốt nhất.</string>
+    <string name="welcome_one">%1$s sẽ trả lời. Bật thêm tác tử để chúng thảo luận.</string>
+    <string name="try_asking">Thử hỏi</string>
+    <string-array name="examples">
+        <item>Với nhà thiết kế sản phẩm, MacBook Air hay MacBook Pro tốt hơn?</item>
+        <item>Lên kế hoạch chuyến đi Goa 3 ngày với ngân sách ₹20.000</item>
+        <item>Giải thích bảo mật cấp hàng trong Postgres bằng một ví dụ đơn giản</item>
+        <item>Đánh giá ý tưởng này: ứng dụng biến ghi chú giọng nói thành việc cần làm</item>
+    </string-array>
+    <string-array name="discussion_options">
+        <item>Chỉ trả lời</item>
+        <item>1 vòng nhận xét</item>
+        <item>2 vòng nhận xét</item>
+    </string-array>
+    <string name="discussion_chip">"⇄  %1$s"</string>
+    <string name="discussion_cd">Thảo luận: %1$s. Nhấn để thay đổi</string>
+    <string name="discussion_title">Thảo luận</string>
+    <string name="final_by_chip">"★  Kết luận: %1$s"</string>
+    <string name="final_by_cd">Câu trả lời cuối do %1$s viết. Nhấn để thay đổi</string>
+    <string name="final_by_title">Ai viết câu trả lời cuối</string>
+    <string name="mic_cd">Nói câu hỏi của bạn</string>
+    <string name="hint_ask">Hỏi bất cứ điều gì…</string>
+    <string name="hint_ask_another">Hỏi câu khác…</string>
+    <string name="stop">Dừng</string>
+    <string name="ask_council">Hỏi hội đồng</string>
+    <string name="stopped">Đã dừng</string>
+    <string name="no_speech">Điện thoại này không có tính năng nhận dạng giọng nói</string>
+    <string name="empty_question">Hãy nhập hoặc nói câu hỏi trước</string>
+
+    <string name="skipped">Đã bỏ qua (không có câu trả lời trước đó)</string>
+    <string name="no_agent_answered">Không tác tử nào trả lời được. Mở các vòng để xem lý do.</string>
+    <string name="judge_failed">%1$s không viết được câu trả lời cuối: %2$s</string>
+    <string name="went_wrong">Đã xảy ra lỗi: %1$s</string>
+    <string name="answering">Đang trả lời…</string>
+    <string name="reviewing">Đang nhận xét…</string>
+    <string name="failed">Thất bại</string>
+    <string name="done_in">"✓  %1$.1f giây"</string>
+    <string name="seconds">%1$.1f giây</string>
+    <string name="working">đang xử lý…</string>
+    <string name="judge_writing">"★  %1$s đang viết câu trả lời tốt nhất…"</string>
+    <string name="writing_best">Đang viết câu trả lời tốt nhất từ các phản hồi…</string>
+
+    <string name="best_answer">Câu trả lời tốt nhất</string>
+    <string name="first_answers">Câu trả lời đầu</string>
+    <string name="review_n">Nhận xét %1$d</string>
+    <string name="answer_from">Câu trả lời · %1$s</string>
+    <string name="best_answer_by">Câu trả lời tốt nhất · của %1$s</string>
+    <string name="share_answer">Chia sẻ câu trả lời</string>
+    <string name="copied_answer">Đã sao chép câu trả lời</string>
+    <string name="copied_answer_from">Đã sao chép câu trả lời của %1$s</string>
+    <string name="show_more">Xem thêm</string>
+    <string name="show_less">Thu gọn</string>
+    <string name="answer_title">Câu trả lời</string>
+
+    <string name="report">Báo cáo</string>
+    <string name="reported">Đã báo cáo</string>
+    <string name="report_cd">Báo cáo câu trả lời của %1$s</string>
+    <string name="reported_cd">Đã báo cáo câu trả lời của %1$s</string>
+    <string name="report_question">Câu trả lời này có vấn đề gì?</string>
+    <string-array name="report_reasons">
+        <item>Có hại hoặc nguy hiểm</item>
+        <item>Thù ghét hoặc quấy rối</item>
+        <item>Nội dung tình dục</item>
+        <item>Sai hoặc gây hiểu lầm</item>
+        <item>Lý do khác</item>
+    </string-array>
+    <string name="report_confirm_title">Gửi báo cáo này?</string>
+    <string name="report_confirm_body">Ứng dụng email sẽ mở với một báo cáo gửi nhà phát triển Council: lý do, câu hỏi của bạn và câu trả lời này. Bạn có thể đọc và sửa trước khi gửi. Không có gì được gửi cho đến khi bạn gửi.</string>
+    <string name="write_email">Viết email</string>
+    <string name="no_email_app">Không tìm thấy ứng dụng email. Báo cáo đã được sao chép; hãy dán vào email.</string>
+
+    <string name="add_agent">"+  Thêm tác tử"</string>
+    <string name="api_keys">Khóa API</string>
+    <string name="key_saved_as">"Đã lưu  %1$s"</string>
+    <string name="key_not_added">Chưa thêm</string>
+    <string name="add_key">Thêm khóa</string>
+    <string name="keys_note">Khóa được mã hóa bằng phần cứng bảo mật của điện thoại và không bao giờ rời khỏi máy, trừ khi gửi tới nhà cung cấp tương ứng. Mẹo: thêm tác tử thứ hai từ cùng nhà cung cấp với vai trò khác, như người phản biện.</string>
+    <string name="key_hint">Dán khóa API của bạn</string>
+    <string name="key_help">Lấy khóa tại %1$s. Nhấn giữ ô để dán.</string>
+    <string name="key_title">Khóa %1$s</string>
+    <string name="key_saved">Đã lưu khóa</string>
+    <string name="key_removed">Đã gỡ khóa</string>
+    <string name="add_key_first">Hãy thêm khóa %1$s trước</string>
+
+    <string name="name">Tên</string>
+    <string name="provider">Nhà cung cấp</string>
+    <string name="model">Mô hình</string>
+    <string name="model_hint">Tên mô hình</string>
+    <string name="show_models">Hiện mô hình cho khóa của tôi</string>
+    <string name="models_failed">Không tải được mô hình</string>
+    <string name="no_models">Không tìm thấy mô hình trò chuyện cho khóa này</string>
+    <string name="models_hint">Mới nhất ở trên. Nhấn chọn một mô hình rồi Lưu.</string>
+    <string name="role_label">Vai trò: tác tử này nên suy nghĩ thế nào</string>
+    <string name="role_hint">Ví dụ: người kiểm chứng cẩn thận</string>
+    <string name="delete_agent_title">Xóa %1$s?</string>
+
+    <string name="history_empty_title">Chưa có câu hỏi nào</string>
+    <string name="history_empty_body">Câu hỏi của bạn và câu trả lời của hội đồng sẽ hiện ở đây. Chúng chỉ được lưu trên điện thoại này.</string>
+    <string name="history_failed">thất bại</string>
+    <string name="clear_all">Xóa toàn bộ lịch sử</string>
+    <string name="clear_all_title">Xóa toàn bộ lịch sử?</string>
+    <string name="clear_all_body">Thao tác này xóa mọi câu hỏi và câu trả lời đã lưu trên điện thoại này.</string>
+    <string name="history_tip">Mẹo: nhấn giữ một câu hỏi để xóa.</string>
+    <string name="ask_again">Hỏi lại</string>
+    <string name="delete_question_title">Xóa câu hỏi này?</string>
+
+    <string name="err_unknown_provider">Nhà cung cấp không xác định</string>
+    <string name="err_timeout">Hết thời gian chờ phản hồi</string>
+    <string name="err_no_connection">Không có kết nối: %1$s</string>
+    <string name="err_unreadable">Không đọc được phản hồi (%1$s)</string>
+    <string name="err_claude_declined">Claude từ chối trả lời câu này</string>
+    <string name="err_chatgpt_declined">ChatGPT từ chối: %1$s</string>
+    <string name="err_gemini_blocked">Gemini đã chặn câu hỏi (%1$s)</string>
+    <string name="err_gemini_declined">Gemini từ chối trả lời câu này</string>
+    <string name="err_empty">Phản hồi trống</string>
+    <string name="reply_cut_off">[Phản hồi bị cắt do giới hạn độ dài]</string>
+    <string name="err_key_refused">Khóa không được chấp nhận (%1$d)</string>
+    <string name="err_model_not_found">Không tìm thấy mô hình (404)</string>
+    <string name="err_rate_limit">Vượt giới hạn yêu cầu hoặc hết tín dụng (429)</string>
+    <string name="err_provider">Nhà cung cấp gặp lỗi (%1$d)</string>
+    <string name="err_refused">Yêu cầu bị từ chối (%1$d)</string>
+    <string name="err_with_detail">%1$s: %2$s</string>
+</resources>

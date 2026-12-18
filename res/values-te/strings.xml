@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Council</string>
+    <string name="back">వెనుకకు</string>
+    <string name="back_to">"‹  %1$s"</string>
+    <string name="tab_ask">అడగండి</string>
+    <string name="tab_agents">ఏజెంట్‌లు</string>
+    <string name="tab_history">చరిత్ర</string>
+    <string name="selected_cd">%1$s, ఎంచుకోబడింది</string>
+    <string name="cancel">రద్దు చేయి</string>
+    <string name="save">సేవ్ చేయి</string>
+    <string name="saved">సేవ్ చేయబడింది</string>
+    <string name="delete">తొలగించు</string>
+    <string name="remove">తీసివేయి</string>
+    <string name="change">మార్చు</string>
+    <string name="clear">క్లియర్ చేయి</string>
+    <string name="copy">కాపీ చేయి</string>
+    <string name="share">షేర్ చేయి</string>
+    <string name="loading">లోడ్ అవుతోంది…</string>
+    <string name="a11y_show_options">ఎంపికలు చూపు</string>
+
+    <string name="role_claude">జాగ్రత్తగా ఆలోచించేవారు. వాస్తవాలు, తర్కం, అరుదైన సందర్భాలను తనిఖీ చేయండి; ఏదైనా అనిశ్చితంగా ఉంటే స్పష్టంగా చెప్పండి.</string>
+    <string name="role_chatgpt">ఆచరణాత్మక సాధారణవాది. నిర్దిష్ట దశలు లేదా ఉదాహరణలతో స్పష్టమైన, ఉపయోగపడే సమాధానాలు ఇవ్వండి.</string>
+    <string name="role_gemini">పరిశోధకులు. ఇతరులు మిస్ అయ్యే విస్తృత జ్ఞానం, ప్రత్యామ్నాయాలు, లాభనష్టాలను అందించండి.</string>
+    <string name="role_devil">ప్రతివాది. ఇతర సమాధానాల్లోని బలహీనతలు, ప్రమాదాలను వెతకండి.</string>
+    <string name="agent_n">ఏజెంట్ %1$d</string>
+    <string name="agent_default_name">ఏజెంట్</string>
+    <string name="needs_key">%1$s కీ అవసరం</string>
+    <string name="pick_model">మోడల్‌ను ఎంచుకోండి</string>
+
+    <string name="setup_title">మీ ఏజెంట్‌లను సెటప్ చేయండి</string>
+    <string name="setup_body">Claude, ChatGPT లేదా Gemini కోసం API కీని జోడించండి. మీరు ఆన్ చేసిన ప్రతి ఏజెంట్ మీ ప్రశ్నకు సమాధానం ఇస్తుంది, ఇతరుల సమాధానాలను చదివి తన సమాధానాన్ని మెరుగుపరుస్తుంది. ఆ తర్వాత ఒకటి ఉత్తమ సమాధానాన్ని రాస్తుంది.</string>
+    <string name="setup_button">ఏజెంట్‌లను సెటప్ చేయి</string>
+    <string name="welcome_title">మీ కౌన్సిల్‌ను అడగండి</string>
+    <string name="welcome_many">%1$s సమాధానం ఇస్తాయి, ఒకరినొకరు సమీక్షించి, ఒక ఉత్తమ సమాధానంపై అంగీకరిస్తాయి.</string>
+    <string name="welcome_one">%1$s సమాధానం ఇస్తుంది. చర్చ కోసం మరిన్ని ఏజెంట్‌లను ఆన్ చేయండి.</string>
+    <string name="try_asking">ఇలా అడిగి చూడండి</string>
+    <string-array name="examples">
+        <item>ప్రోడక్ట్ డిజైనర్‌కు ఏది మంచిది: MacBook Air లేదా MacBook Pro?</item>
+        <item>₹20,000 బడ్జెట్‌లో Goaకి 3 రోజుల ట్రిప్ ప్లాన్ చేయండి</item>
+        <item>Postgresలో row-level security‌ను ఒక సులభమైన ఉదాహరణతో వివరించండి</item>
+        <item>ఈ ఐడియాను సమీక్షించండి: వాయిస్ నోట్స్‌ను టాస్క్‌లుగా మార్చే యాప్</item>
+    </string-array>
+    <string-array name="discussion_options">
+        <item>సమాధానం మాత్రమే</item>
+        <item>1 సమీక్ష రౌండ్</item>
+        <item>2 సమీక్ష రౌండ్‌లు</item>
+    </string-array>
+    <string name="discussion_chip">"⇄  %1$s"</string>
+    <string name="discussion_cd">చర్చ: %1$s. మార్చడానికి నొక్కండి</string>
+    <string name="discussion_title">చర్చ</string>
+    <string name="final_by_chip">"★  తుది సమాధానం: %1$s"</string>
+    <string name="final_by_cd">తుది సమాధానం రాసేది %1$s. మార్చడానికి నొక్కండి</string>
+    <string name="final_by_title">తుది సమాధానం రాసేది</string>
+    <string name="mic_cd">మీ ప్రశ్నను చెప్పండి</string>
+    <string name="hint_ask">ఏదైనా అడగండి…</string>
+    <string name="hint_ask_another">మరో ప్రశ్న అడగండి…</string>
+    <string name="stop">ఆపు</string>
+    <string name="ask_council">కౌన్సిల్‌ను అడగండి</string>
+    <string name="stopped">ఆపబడింది</string>
+    <string name="no_speech">ఈ ఫోన్‌లో వాయిస్ గుర్తింపు లేదు</string>
+    <string name="empty_question">ముందుగా ఒక ప్రశ్నను టైప్ చేయండి లేదా చెప్పండి</string>
+
+    <string name="skipped">దాటవేయబడింది (మునుపటి సమాధానం లేదు)</string>
+    <string name="no_agent_answered">ఏ ఏజెంట్ కూడా సమాధానం ఇవ్వలేకపోయింది. కారణం చూడటానికి రౌండ్‌లను తెరవండి.</string>
+    <string name="judge_failed">%1$s తుది సమాధానాన్ని రాయలేకపోయింది: %2$s</string>
+    <string name="went_wrong">ఏదో తప్పు జరిగింది: %1$s</string>
+    <string name="answering">సమాధానం ఇస్తోంది…</string>
+    <string name="reviewing">సమీక్షిస్తోంది…</string>
+    <string name="failed">విఫలమైంది</string>
+    <string name="done_in">"✓  %1$.1f సె"</string>
+    <string name="seconds">%1$.1f సె</string>
+    <string name="working">పని చేస్తోంది…</string>
+    <string name="judge_writing">"★  %1$s ఉత్తమ సమాధానాన్ని రాస్తోంది…"</string>
+    <string name="writing_best">అందరి సమాధానాల నుండి ఉత్తమ సమాధానాన్ని రాస్తోంది…</string>
+
+    <string name="best_answer">ఉత్తమ సమాధానం</string>
+    <string name="first_answers">మొదటి సమాధానాలు</string>
+    <string name="review_n">సమీక్ష %1$d</string>
+    <string name="answer_from">సమాధానం · %1$s</string>
+    <string name="best_answer_by">ఉత్తమ సమాధానం · %1$s</string>
+    <string name="share_answer">సమాధానాన్ని షేర్ చేయి</string>
+    <string name="copied_answer">సమాధానం కాపీ చేయబడింది</string>
+    <string name="copied_answer_from">%1$s సమాధానం కాపీ చేయబడింది</string>
+    <string name="show_more">మరింత చూపు</string>
+    <string name="show_less">తక్కువ చూపు</string>
+    <string name="answer_title">సమాధానం</string>
+
+    <string name="report">రిపోర్ట్ చేయి</string>
+    <string name="reported">రిపోర్ట్ చేయబడింది</string>
+    <string name="report_cd">%1$s సమాధానాన్ని రిపోర్ట్ చేయి</string>
+    <string name="reported_cd">%1$s సమాధానం రిపోర్ట్ చేయబడింది</string>
+    <string name="report_question">ఈ సమాధానంలో సమస్య ఏమిటి?</string>
+    <string-array name="report_reasons">
+        <item>హానికరం లేదా ప్రమాదకరం</item>
+        <item>ద్వేషపూరితం లేదా వేధింపు</item>
+        <item>లైంగిక కంటెంట్</item>
+        <item>తప్పు లేదా తప్పుదారి పట్టించేది</item>
+        <item>ఇంకేదైనా</item>
+    </string-array>
+    <string name="report_confirm_title">ఈ రిపోర్ట్ పంపాలా?</string>
+    <string name="report_confirm_body">మీ ఈమెయిల్ యాప్ Council డెవలపర్‌కు రిపోర్ట్‌తో తెరుచుకుంటుంది: కారణం, మీ ప్రశ్న, ఈ సమాధానం. పంపే ముందు మీరు దాన్ని చదివి మార్చవచ్చు. మీరు పంపే వరకు ఏదీ పంపబడదు.</string>
+    <string name="write_email">ఈమెయిల్ రాయి</string>
+    <string name="no_email_app">ఈమెయిల్ యాప్ కనబడలేదు. రిపోర్ట్ కాపీ చేయబడింది; దాన్ని ఈమెయిల్‌లో పేస్ట్ చేయండి.</string>
+
+    <string name="add_agent">"+  ఏజెంట్‌ను జోడించు"</string>
+    <string name="api_keys">API కీలు</string>
+    <string name="key_saved_as">"సేవ్ చేయబడింది  %1$s"</string>
+    <string name="key_not_added">జోడించలేదు</string>
+    <string name="add_key">కీని జోడించు</string>
+    <string name="keys_note">కీలు ఈ ఫోన్ సురక్షిత హార్డ్‌వేర్‌తో ఎన్‌క్రిప్ట్ చేయబడతాయి, అవి చెందిన ప్రొవైడర్‌కు తప్ప ఫోన్ బయటికి ఎప్పుడూ వెళ్లవు. చిట్కా: అదే ప్రొవైడర్ నుండి వేరే పాత్రతో రెండో ఏజెంట్‌ను జోడించండి, ఉదాహరణకు ప్రతివాది.</string>
+    <string name="key_hint">మీ API కీని పేస్ట్ చేయండి</string>
+    <string name="key_help">%1$s వద్ద పొందండి. పేస్ట్ చేయడానికి బాక్స్‌ను ఎక్కువసేపు నొక్కండి.</string>
+    <string name="key_title">%1$s కీ</string>
+    <string name="key_saved">కీ సేవ్ చేయబడింది</string>
+    <string name="key_removed">కీ తీసివేయబడింది</string>
+    <string name="add_key_first">ముందుగా %1$s కీని జోడించండి</string>
+
+    <string name="name">పేరు</string>
+    <string name="provider">ప్రొవైడర్</string>
+    <string name="model">మోడల్</string>
+    <string name="model_hint">మోడల్ పేరు</string>
+    <string name="show_models">నా కీకి ఉన్న మోడల్‌లను చూపు</string>
+    <string name="models_failed">మోడల్‌లను లోడ్ చేయలేకపోయింది</string>
+    <string name="no_models">ఈ కీకి చాట్ మోడల్‌లు కనబడలేదు</string>
+    <string name="models_hint">కొత్తవి ముందు. ఒకదాన్ని నొక్కి, ఆపై సేవ్ చేయండి.</string>
+    <string name="role_label">పాత్ర: ఈ ఏజెంట్ ఎలా ఆలోచించాలి</string>
+    <string name="role_hint">ఉదాహరణకు: జాగ్రత్తగా వాస్తవాలు తనిఖీ చేసేవారు</string>
+    <string name="delete_agent_title">%1$sను తొలగించాలా?</string>
+
+    <string name="history_empty_title">ఇంకా ప్రశ్నలు లేవు</string>
+    <string name="history_empty_body">మీ ప్రశ్నలు, కౌన్సిల్ సమాధానాలు ఇక్కడ కనిపిస్తాయి. అవి ఈ ఫోన్‌లో మాత్రమే ఉంటాయి.</string>
+    <string name="history_failed">విఫలమైంది</string>
+    <string name="clear_all">మొత్తం చరిత్రను క్లియర్ చేయి</string>
+    <string name="clear_all_title">మొత్తం చరిత్రను క్లియర్ చేయాలా?</string>
+    <string name="clear_all_body">ఇది ఈ ఫోన్‌లో సేవ్ చేసిన ప్రతి ప్రశ్న, సమాధానాన్ని తొలగిస్తుంది.</string>
+    <string name="history_tip">చిట్కా: ప్రశ్నను తొలగించడానికి దాన్ని ఎక్కువసేపు నొక్కండి.</string>
+    <string name="ask_again">మళ్లీ అడగండి</string>
+    <string name="delete_question_title">ఈ ప్రశ్నను తొలగించాలా?</string>
+
+    <string name="err_unknown_provider">తెలియని ప్రొవైడర్</string>
+    <string name="err_timeout">సమాధానం కోసం వేచి ఉండే సమయం ముగిసింది</string>
+    <string name="err_no_connection">కనెక్షన్ లేదు: %1$s</string>
+    <string name="err_unreadable">సమాధానాన్ని చదవలేకపోయింది (%1$s)</string>
+    <string name="err_claude_declined">Claude దీనికి సమాధానం ఇవ్వడానికి నిరాకరించింది</string>
+    <string name="err_chatgpt_declined">ChatGPT నిరాకరించింది: %1$s</string>
+    <string name="err_gemini_blocked">Gemini ప్రశ్నను బ్లాక్ చేసింది (%1$s)</string>
+    <string name="err_gemini_declined">Gemini దీనికి సమాధానం ఇవ్వడానికి నిరాకరించింది</string>
+    <string name="err_empty">ఖాళీ సమాధానం</string>
+    <string name="reply_cut_off">[పొడవు పరిమితి వద్ద సమాధానం కత్తిరించబడింది]</string>
+    <string name="err_key_refused">కీ ఆమోదించబడలేదు (%1$d)</string>
+    <string name="err_model_not_found">మోడల్ కనబడలేదు (404)</string>
+    <string name="err_rate_limit">రేట్ లిమిట్ లేదా క్రెడిట్ అయిపోయింది (429)</string>
+    <string name="err_provider">ప్రొవైడర్‌లో లోపం జరిగింది (%1$d)</string>
+    <string name="err_refused">అభ్యర్థన తిరస్కరించబడింది (%1$d)</string>
+    <string name="err_with_detail">%1$s: %2$s</string>
+</resources>

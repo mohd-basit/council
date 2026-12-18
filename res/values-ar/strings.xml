@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Council</string>
+    <string name="back">رجوع</string>
+    <string name="back_to">"‹  %1$s"</string>
+    <string name="tab_ask">اسأل</string>
+    <string name="tab_agents">الوكلاء</string>
+    <string name="tab_history">السجل</string>
+    <string name="selected_cd">%1$s، محدد</string>
+    <string name="cancel">إلغاء</string>
+    <string name="save">حفظ</string>
+    <string name="saved">تم الحفظ</string>
+    <string name="delete">حذف</string>
+    <string name="remove">إزالة</string>
+    <string name="change">تغيير</string>
+    <string name="clear">مسح</string>
+    <string name="copy">نسخ</string>
+    <string name="share">مشاركة</string>
+    <string name="loading">جارٍ التحميل…</string>
+    <string name="a11y_show_options">عرض الخيارات</string>
+
+    <string name="role_claude">مفكر دقيق. تحقق من الحقائق والمنطق والحالات الخاصة، وقل بوضوح عندما يكون شيء غير مؤكد.</string>
+    <string name="role_chatgpt">خبير عملي شامل. قدّم إجابات واضحة وقابلة للتنفيذ بخطوات أو أمثلة محددة.</string>
+    <string name="role_gemini">باحث. قدّم معرفة واسعة وبدائل ومفاضلات قد يغفل عنها الآخرون.</string>
+    <string name="role_devil">محامي الشيطان. ابحث عن نقاط الضعف والمخاطر في الإجابات الأخرى.</string>
+    <string name="agent_n">وكيل %1$d</string>
+    <string name="agent_default_name">وكيل</string>
+    <string name="needs_key">يحتاج إلى مفتاح %1$s</string>
+    <string name="pick_model">اختر نموذجًا</string>
+
+    <string name="setup_title">إعداد الوكلاء</string>
+    <string name="setup_body">أضف مفتاح API لـ Claude أو ChatGPT أو Gemini. كل وكيل تشغّله يجيب عن سؤالك، ويقرأ إجابات الآخرين ويحسّن إجابته. ثم يكتب أحدهم أفضل إجابة.</string>
+    <string name="setup_button">إعداد الوكلاء</string>
+    <string name="welcome_title">اسأل مجلسك</string>
+    <string name="welcome_many">يجيب %1$s، ويراجع بعضهم بعضًا، ثم يتفقون على أفضل إجابة.</string>
+    <string name="welcome_one">سيجيب %1$s. شغّل وكلاء آخرين ليتناقشوا.</string>
+    <string name="try_asking">جرّب أن تسأل</string>
+    <string-array name="examples">
+        <item>أيهما أفضل لمصمم المنتجات: MacBook Air أم MacBook Pro؟</item>
+        <item>خطط لرحلة 3 أيام إلى Goa بميزانية ₹20,000</item>
+        <item>اشرح الأمان على مستوى الصف في Postgres بمثال بسيط</item>
+        <item>قيّم هذه الفكرة: تطبيق يحوّل الملاحظات الصوتية إلى مهام</item>
+    </string-array>
+    <string-array name="discussion_options">
+        <item>إجابة فقط</item>
+        <item>جولة مراجعة واحدة</item>
+        <item>جولتا مراجعة</item>
+    </string-array>
+    <string name="discussion_chip">"⇄  %1$s"</string>
+    <string name="discussion_cd">النقاش: %1$s. انقر للتغيير</string>
+    <string name="discussion_title">النقاش</string>
+    <string name="final_by_chip">"★  النهائية من %1$s"</string>
+    <string name="final_by_cd">الإجابة النهائية يكتبها %1$s. انقر للتغيير</string>
+    <string name="final_by_title">من يكتب الإجابة النهائية</string>
+    <string name="mic_cd">قل سؤالك</string>
+    <string name="hint_ask">اسأل عن أي شيء…</string>
+    <string name="hint_ask_another">اطرح سؤالًا آخر…</string>
+    <string name="stop">إيقاف</string>
+    <string name="ask_council">اسأل المجلس</string>
+    <string name="stopped">تم الإيقاف</string>
+    <string name="no_speech">لا يتوفر التعرف على الكلام في هذا الهاتف</string>
+    <string name="empty_question">اكتب سؤالًا أو قله أولًا</string>
+
+    <string name="skipped">تم التخطي (لا توجد إجابة سابقة)</string>
+    <string name="no_agent_answered">لم يتمكن أي وكيل من الإجابة. افتح الجولات لمعرفة السبب.</string>
+    <string name="judge_failed">تعذّر على %1$s كتابة الإجابة النهائية: %2$s</string>
+    <string name="went_wrong">حدث خطأ: %1$s</string>
+    <string name="answering">جارٍ الإجابة…</string>
+    <string name="reviewing">جارٍ المراجعة…</string>
+    <string name="failed">فشل</string>
+    <string name="done_in">"✓  %1$.1f ث"</string>
+    <string name="seconds">%1$.1f ث</string>
+    <string name="working">جارٍ العمل…</string>
+    <string name="judge_writing">"★  %1$s يكتب أفضل إجابة…"</string>
+    <string name="writing_best">جارٍ كتابة أفضل إجابة من ردود الجميع…</string>
+
+    <string name="best_answer">أفضل إجابة</string>
+    <string name="first_answers">الإجابات الأولى</string>
+    <string name="review_n">المراجعة %1$d</string>
+    <string name="answer_from">إجابة · %1$s</string>
+    <string name="best_answer_by">أفضل إجابة · من %1$s</string>
+    <string name="share_answer">مشاركة الإجابة</string>
+    <string name="copied_answer">تم نسخ الإجابة</string>
+    <string name="copied_answer_from">تم نسخ إجابة %1$s</string>
+    <string name="show_more">عرض المزيد</string>
+    <string name="show_less">عرض أقل</string>
+    <string name="answer_title">الإجابة</string>
+
+    <string name="report">إبلاغ</string>
+    <string name="reported">تم الإبلاغ</string>
+    <string name="report_cd">الإبلاغ عن إجابة %1$s</string>
+    <string name="reported_cd">تم الإبلاغ عن إجابة %1$s</string>
+    <string name="report_question">ما المشكلة في هذه الإجابة؟</string>
+    <string-array name="report_reasons">
+        <item>ضارة أو خطيرة</item>
+        <item>تحض على الكراهية أو المضايقة</item>
+        <item>محتوى جنسي</item>
+        <item>خاطئة أو مضللة</item>
+        <item>سبب آخر</item>
+    </string-array>
+    <string name="report_confirm_title">هل تريد إرسال هذا البلاغ؟</string>
+    <string name="report_confirm_body">سيفتح تطبيق البريد الإلكتروني ببلاغ إلى مطوّر Council يتضمن السبب وسؤالك وهذه الإجابة. يمكنك قراءته وتعديله قبل الإرسال. لن يُرسل أي شيء حتى ترسله أنت.</string>
+    <string name="write_email">كتابة رسالة</string>
+    <string name="no_email_app">لم يتم العثور على تطبيق بريد إلكتروني. تم نسخ البلاغ؛ الصقه في رسالة بريد إلكتروني.</string>
+
+    <string name="add_agent">"+  إضافة وكيل"</string>
+    <string name="api_keys">مفاتيح API</string>
+    <string name="key_saved_as">"محفوظ  %1$s"</string>
+    <string name="key_not_added">غير مضاف</string>
+    <string name="add_key">إضافة مفتاح</string>
+    <string name="keys_note">تُشفَّر المفاتيح بالعتاد الآمن في هذا الهاتف ولا تغادره أبدًا، إلا إلى المزوّد الذي تخصه. نصيحة: أضف وكيلًا ثانيًا من المزوّد نفسه بدور مختلف، مثل محامي الشيطان.</string>
+    <string name="key_hint">الصق مفتاح API</string>
+    <string name="key_help">احصل على واحد من %1$s. اضغط مطولًا على المربع للصق.</string>
+    <string name="key_title">مفتاح %1$s</string>
+    <string name="key_saved">تم حفظ المفتاح</string>
+    <string name="key_removed">تمت إزالة المفتاح</string>
+    <string name="add_key_first">أضف مفتاح %1$s أولًا</string>
+
+    <string name="name">الاسم</string>
+    <string name="provider">المزوّد</string>
+    <string name="model">النموذج</string>
+    <string name="model_hint">اسم النموذج</string>
+    <string name="show_models">عرض النماذج المتاحة لمفتاحي</string>
+    <string name="models_failed">تعذّر تحميل النماذج</string>
+    <string name="no_models">لم يتم العثور على نماذج دردشة لهذا المفتاح</string>
+    <string name="models_hint">الأحدث أولًا. انقر على أحدها ثم حفظ.</string>
+    <string name="role_label">الدور: كيف يجب أن يفكر هذا الوكيل</string>
+    <string name="role_hint">مثال: مدقق حقائق حريص</string>
+    <string name="delete_agent_title">حذف %1$s؟</string>
+
+    <string name="history_empty_title">لا توجد أسئلة بعد</string>
+    <string name="history_empty_body">ستظهر هنا أسئلتك وإجابات المجلس. تُحفظ على هذا الهاتف فقط.</string>
+    <string name="history_failed">فشل</string>
+    <string name="clear_all">مسح السجل بالكامل</string>
+    <string name="clear_all_title">هل تريد مسح السجل بالكامل؟</string>
+    <string name="clear_all_body">سيؤدي هذا إلى حذف كل الأسئلة والإجابات المحفوظة على هذا الهاتف.</string>
+    <string name="history_tip">نصيحة: اضغط مطولًا على سؤال لحذفه.</string>
+    <string name="ask_again">اسأل مرة أخرى</string>
+    <string name="delete_question_title">هل تريد حذف هذا السؤال؟</string>
+
+    <string name="err_unknown_provider">مزوّد غير معروف</string>
+    <string name="err_timeout">انتهت مهلة انتظار الرد</string>
+    <string name="err_no_connection">لا يوجد اتصال: %1$s</string>
+    <string name="err_unreadable">تعذّرت قراءة الرد (%1$s)</string>
+    <string name="err_claude_declined">رفض Claude الإجابة عن هذا السؤال</string>
+    <string name="err_chatgpt_declined">رفض ChatGPT: %1$s</string>
+    <string name="err_gemini_blocked">حظر Gemini السؤال (%1$s)</string>
+    <string name="err_gemini_declined">رفض Gemini الإجابة عن هذا السؤال</string>
+    <string name="err_empty">رد فارغ</string>
+    <string name="reply_cut_off">[انقطع الرد عند حد الطول]</string>
+    <string name="err_key_refused">لم يُقبل المفتاح (%1$d)</string>
+    <string name="err_model_not_found">النموذج غير موجود (404)</string>
+    <string name="err_rate_limit">تم تجاوز حد الاستخدام أو نفد الرصيد (429)</string>
+    <string name="err_provider">حدث خطأ لدى المزوّد (%1$d)</string>
+    <string name="err_refused">تم رفض الطلب (%1$d)</string>
+    <string name="err_with_detail">%1$s: %2$s</string>
+</resources>

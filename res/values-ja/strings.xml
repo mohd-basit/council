@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Council</string>
+    <string name="back">戻る</string>
+    <string name="back_to">"‹  %1$s"</string>
+    <string name="tab_ask">質問</string>
+    <string name="tab_agents">エージェント</string>
+    <string name="tab_history">履歴</string>
+    <string name="selected_cd">%1$s、選択中</string>
+    <string name="cancel">キャンセル</string>
+    <string name="save">保存</string>
+    <string name="saved">保存しました</string>
+    <string name="delete">削除</string>
+    <string name="remove">削除</string>
+    <string name="change">変更</string>
+    <string name="clear">消去</string>
+    <string name="copy">コピー</string>
+    <string name="share">共有</string>
+    <string name="loading">読み込み中…</string>
+    <string name="a11y_show_options">オプションを表示</string>
+
+    <string name="role_claude">慎重に考える担当。事実・論理・例外的なケースを確認し、不確かな点ははっきりそう伝える。</string>
+    <string name="role_chatgpt">実践的なジェネラリスト。具体的な手順や例を添えて、明確で実行しやすい回答をする。</string>
+    <string name="role_gemini">リサーチ担当。幅広い知識、代替案、他の回答が見落としがちなトレードオフを示す。</string>
+    <string name="role_devil">あえて反論する担当。他の回答の弱点やリスクを探す。</string>
+    <string name="agent_n">エージェント %1$d</string>
+    <string name="agent_default_name">エージェント</string>
+    <string name="needs_key">%1$s のキーが必要です</string>
+    <string name="pick_model">モデルを選択してください</string>
+
+    <string name="setup_title">エージェントを設定</string>
+    <string name="setup_body">Claude、ChatGPT、Gemini のいずれかの API キーを追加してください。オンにしたエージェントがそれぞれ質問に答え、他の回答を読んで自分の回答を改善します。最後に 1 人が最良の回答をまとめます。</string>
+    <string name="setup_button">エージェントを設定</string>
+    <string name="welcome_title">Council に質問</string>
+    <string name="welcome_many">%1$s が回答し、互いにレビューして、最良の回答を 1 つにまとめます。</string>
+    <string name="welcome_one">%1$s が回答します。議論させるにはエージェントを追加でオンにしてください。</string>
+    <string name="try_asking">質問の例</string>
+    <string-array name="examples">
+        <item>プロダクトデザイナーには MacBook Air と MacBook Pro のどちらが向いている？</item>
+        <item>予算 ₹20,000 で Goa への 3 日間の旅行プランを立てて</item>
+        <item>Postgres の行レベルセキュリティを簡単な例で説明して</item>
+        <item>このアイデアを評価して：音声メモをタスクに変換するアプリ</item>
+    </string-array>
+    <string-array name="discussion_options">
+        <item>回答のみ</item>
+        <item>レビュー 1 回</item>
+        <item>レビュー 2 回</item>
+    </string-array>
+    <string name="discussion_chip">"⇄  %1$s"</string>
+    <string name="discussion_cd">議論：%1$s。タップして変更</string>
+    <string name="discussion_title">議論</string>
+    <string name="final_by_chip">"★  最終回答：%1$s"</string>
+    <string name="final_by_cd">最終回答の担当：%1$s。タップして変更</string>
+    <string name="final_by_title">最終回答の担当</string>
+    <string name="mic_cd">音声で質問</string>
+    <string name="hint_ask">何でも質問…</string>
+    <string name="hint_ask_another">別の質問をする…</string>
+    <string name="stop">停止</string>
+    <string name="ask_council">Council に質問</string>
+    <string name="stopped">停止しました</string>
+    <string name="no_speech">このスマートフォンでは音声認識を利用できません</string>
+    <string name="empty_question">先に質問を入力するか話してください</string>
+
+    <string name="skipped">スキップ（前の回答なし）</string>
+    <string name="no_agent_answered">どのエージェントも回答できませんでした。理由は各ラウンドで確認できます。</string>
+    <string name="judge_failed">%1$s は最終回答を作成できませんでした：%2$s</string>
+    <string name="went_wrong">問題が発生しました：%1$s</string>
+    <string name="answering">回答中…</string>
+    <string name="reviewing">レビュー中…</string>
+    <string name="failed">失敗</string>
+    <string name="done_in">"✓  %1$.1f 秒"</string>
+    <string name="seconds">%1$.1f 秒</string>
+    <string name="working">処理中…</string>
+    <string name="judge_writing">"★  %1$s が最良の回答を作成中…"</string>
+    <string name="writing_best">全員の回答から最良の回答を作成中…</string>
+
+    <string name="best_answer">最良の回答</string>
+    <string name="first_answers">最初の回答</string>
+    <string name="review_n">レビュー %1$d</string>
+    <string name="answer_from">回答 · %1$s</string>
+    <string name="best_answer_by">最良の回答 · %1$s</string>
+    <string name="share_answer">回答を共有</string>
+    <string name="copied_answer">回答をコピーしました</string>
+    <string name="copied_answer_from">%1$s の回答をコピーしました</string>
+    <string name="show_more">もっと見る</string>
+    <string name="show_less">閉じる</string>
+    <string name="answer_title">回答</string>
+
+    <string name="report">報告</string>
+    <string name="reported">報告済み</string>
+    <string name="report_cd">%1$s の回答を報告</string>
+    <string name="reported_cd">%1$s の回答を報告済み</string>
+    <string name="report_question">この回答の問題点は？</string>
+    <string-array name="report_reasons">
+        <item>有害または危険</item>
+        <item>憎悪表現または嫌がらせ</item>
+        <item>性的なコンテンツ</item>
+        <item>虚偽または誤解を招く</item>
+        <item>その他</item>
+    </string-array>
+    <string name="report_confirm_title">この報告を送信しますか？</string>
+    <string name="report_confirm_body">メールアプリが開き、Council の開発者宛ての報告（理由、質問、この回答）が入力されます。送信前に内容を確認・変更できます。送信するまで何も送られません。</string>
+    <string name="write_email">メールを作成</string>
+    <string name="no_email_app">メールアプリが見つかりません。報告をコピーしたので、メールに貼り付けてください。</string>
+
+    <string name="add_agent">"+  エージェントを追加"</string>
+    <string name="api_keys">API キー</string>
+    <string name="key_saved_as">"保存済み  %1$s"</string>
+    <string name="key_not_added">未追加</string>
+    <string name="add_key">キーを追加</string>
+    <string name="keys_note">キーはこのスマートフォンのセキュアハードウェアで暗号化され、対応するプロバイダ以外に送られることはありません。ヒント：同じプロバイダで役割の異なる 2 つ目のエージェント（反論担当など）を追加してみましょう。</string>
+    <string name="key_hint">API キーを貼り付け</string>
+    <string name="key_help">%1$s で取得できます。ボックスを長押しして貼り付けます。</string>
+    <string name="key_title">%1$s のキー</string>
+    <string name="key_saved">キーを保存しました</string>
+    <string name="key_removed">キーを削除しました</string>
+    <string name="add_key_first">先に %1$s のキーを追加してください</string>
+
+    <string name="name">名前</string>
+    <string name="provider">プロバイダ</string>
+    <string name="model">モデル</string>
+    <string name="model_hint">モデル名</string>
+    <string name="show_models">このキーで使えるモデルを表示</string>
+    <string name="models_failed">モデルを読み込めませんでした</string>
+    <string name="no_models">このキーで使えるチャットモデルはありません</string>
+    <string name="models_hint">新しい順です。1 つタップしてから保存してください。</string>
+    <string name="role_label">役割：このエージェントの考え方</string>
+    <string name="role_hint">例：慎重なファクトチェッカー</string>
+    <string name="delete_agent_title">%1$s を削除しますか？</string>
+
+    <string name="history_empty_title">まだ質問はありません</string>
+    <string name="history_empty_body">質問と Council の回答がここに表示されます。データはこのスマートフォンにのみ保存されます。</string>
+    <string name="history_failed">失敗</string>
+    <string name="clear_all">履歴をすべて消去</string>
+    <string name="clear_all_title">履歴をすべて消去しますか？</string>
+    <string name="clear_all_body">このスマートフォンに保存されたすべての質問と回答が削除されます。</string>
+    <string name="history_tip">ヒント：質問を長押しすると削除できます。</string>
+    <string name="ask_again">もう一度質問</string>
+    <string name="delete_question_title">この質問を削除しますか？</string>
+
+    <string name="err_unknown_provider">不明なプロバイダです</string>
+    <string name="err_timeout">応答の待機がタイムアウトしました</string>
+    <string name="err_no_connection">接続できません：%1$s</string>
+    <string name="err_unreadable">応答を読み取れませんでした（%1$s）</string>
+    <string name="err_claude_declined">Claude はこの質問への回答を控えました</string>
+    <string name="err_chatgpt_declined">ChatGPT が回答を控えました：%1$s</string>
+    <string name="err_gemini_blocked">Gemini が質問をブロックしました（%1$s）</string>
+    <string name="err_gemini_declined">Gemini はこの質問への回答を控えました</string>
+    <string name="err_empty">応答が空です</string>
+    <string name="reply_cut_off">[応答は長さの上限で途切れました]</string>
+    <string name="err_key_refused">キーが承認されませんでした（%1$d）</string>
+    <string name="err_model_not_found">モデルが見つかりません（404）</string>
+    <string name="err_rate_limit">リクエスト上限に達したか、クレジットが残っていません（429）</string>
+    <string name="err_provider">プロバイダでエラーが発生しました（%1$d）</string>
+    <string name="err_refused">リクエストが拒否されました（%1$d）</string>
+    <string name="err_with_detail">%1$s：%2$s</string>
+</resources>

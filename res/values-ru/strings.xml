@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Council</string>
+    <string name="back">Назад</string>
+    <string name="back_to">"‹  %1$s"</string>
+    <string name="tab_ask">Вопрос</string>
+    <string name="tab_agents">Агенты</string>
+    <string name="tab_history">История</string>
+    <string name="selected_cd">%1$s, выбрано</string>
+    <string name="cancel">Отмена</string>
+    <string name="save">Сохранить</string>
+    <string name="saved">Сохранено</string>
+    <string name="delete">Удалить</string>
+    <string name="remove">Удалить</string>
+    <string name="change">Изменить</string>
+    <string name="clear">Очистить</string>
+    <string name="copy">Копировать</string>
+    <string name="share">Поделиться</string>
+    <string name="loading">Загрузка…</string>
+    <string name="a11y_show_options">показать варианты</string>
+
+    <string name="role_claude">Вдумчивый аналитик. Проверяй факты, логику и крайние случаи; прямо говори, если что-то не точно.</string>
+    <string name="role_chatgpt">Практичный универсал. Давай ясные, применимые ответы с конкретными шагами или примерами.</string>
+    <string name="role_gemini">Исследователь. Привноси широкие знания, альтернативы и компромиссы, которые другие могут упустить.</string>
+    <string name="role_devil">Адвокат дьявола. Ищи слабые места и риски в других ответах.</string>
+    <string name="agent_n">Агент %1$d</string>
+    <string name="agent_default_name">Агент</string>
+    <string name="needs_key">Нужен ключ %1$s</string>
+    <string name="pick_model">Выберите модель</string>
+
+    <string name="setup_title">Настройте агентов</string>
+    <string name="setup_body">Добавьте API-ключ для Claude, ChatGPT или Gemini. Каждый включённый агент отвечает на ваш вопрос, читает ответы других и улучшает свой. Затем один из них пишет лучший ответ.</string>
+    <string name="setup_button">Настроить агентов</string>
+    <string name="welcome_title">Спросите свой совет</string>
+    <string name="welcome_many">%1$s отвечают, проверяют друг друга и сходятся на одном лучшем ответе.</string>
+    <string name="welcome_one">Ответит %1$s. Включите больше агентов, чтобы они обсуждали.</string>
+    <string name="try_asking">Попробуйте спросить</string>
+    <string-array name="examples">
+        <item>Что лучше для продуктового дизайнера: MacBook Air или MacBook Pro?</item>
+        <item>Спланируй 3-дневную поездку в Goa с бюджетом ₹20 000</item>
+        <item>Объясни row-level security в Postgres на простом примере</item>
+        <item>Оцени идею: приложение, которое превращает голосовые заметки в задачи</item>
+    </string-array>
+    <string-array name="discussion_options">
+        <item>Только ответ</item>
+        <item>1 раунд проверки</item>
+        <item>2 раунда проверки</item>
+    </string-array>
+    <string name="discussion_chip">"⇄  %1$s"</string>
+    <string name="discussion_cd">Обсуждение: %1$s. Нажмите, чтобы изменить</string>
+    <string name="discussion_title">Обсуждение</string>
+    <string name="final_by_chip">"★  Итог: %1$s"</string>
+    <string name="final_by_cd">Итоговый ответ пишет %1$s. Нажмите, чтобы изменить</string>
+    <string name="final_by_title">Кто пишет итоговый ответ</string>
+    <string name="mic_cd">Задать вопрос голосом</string>
+    <string name="hint_ask">Спросите что угодно…</string>
+    <string name="hint_ask_another">Задайте другой вопрос…</string>
+    <string name="stop">Остановить</string>
+    <string name="ask_council">Спросить совет</string>
+    <string name="stopped">Остановлено</string>
+    <string name="no_speech">На этом телефоне нет распознавания речи</string>
+    <string name="empty_question">Сначала введите или произнесите вопрос</string>
+
+    <string name="skipped">Пропущено (нет предыдущего ответа)</string>
+    <string name="no_agent_answered">Ни один агент не смог ответить. Откройте раунды, чтобы узнать почему.</string>
+    <string name="judge_failed">%1$s не удалось написать итоговый ответ: %2$s</string>
+    <string name="went_wrong">Что-то пошло не так: %1$s</string>
+    <string name="answering">Отвечает…</string>
+    <string name="reviewing">Проверяет…</string>
+    <string name="failed">Ошибка</string>
+    <string name="done_in">"✓  %1$.1f с"</string>
+    <string name="seconds">%1$.1f с</string>
+    <string name="working">в работе…</string>
+    <string name="judge_writing">"★  %1$s пишет лучший ответ…"</string>
+    <string name="writing_best">Пишем лучший ответ на основе всех ответов…</string>
+
+    <string name="best_answer">Лучший ответ</string>
+    <string name="first_answers">Первые ответы</string>
+    <string name="review_n">Проверка %1$d</string>
+    <string name="answer_from">Ответ · %1$s</string>
+    <string name="best_answer_by">Лучший ответ · %1$s</string>
+    <string name="share_answer">Поделиться ответом</string>
+    <string name="copied_answer">Ответ скопирован</string>
+    <string name="copied_answer_from">Ответ %1$s скопирован</string>
+    <string name="show_more">Показать больше</string>
+    <string name="show_less">Свернуть</string>
+    <string name="answer_title">Ответ</string>
+
+    <string name="report">Пожаловаться</string>
+    <string name="reported">Жалоба отправлена</string>
+    <string name="report_cd">Пожаловаться на ответ %1$s</string>
+    <string name="reported_cd">На ответ %1$s подана жалоба</string>
+    <string name="report_question">Что не так с этим ответом?</string>
+    <string-array name="report_reasons">
+        <item>Вредно или опасно</item>
+        <item>Ненависть или оскорбления</item>
+        <item>Сексуальный контент</item>
+        <item>Ложь или введение в заблуждение</item>
+        <item>Другое</item>
+    </string-array>
+    <string name="report_confirm_title">Отправить жалобу?</string>
+    <string name="report_confirm_body">Откроется почтовое приложение с жалобой разработчику Council: причина, ваш вопрос и этот ответ. Перед отправкой её можно прочитать и изменить. Ничего не отправится, пока вы сами не отправите.</string>
+    <string name="write_email">Написать письмо</string>
+    <string name="no_email_app">Почтовое приложение не найдено. Жалоба скопирована; вставьте её в письмо.</string>
+
+    <string name="add_agent">"+  Добавить агента"</string>
+    <string name="api_keys">API-ключи</string>
+    <string name="key_saved_as">"Сохранён  %1$s"</string>
+    <string name="key_not_added">Не добавлен</string>
+    <string name="add_key">Добавить ключ</string>
+    <string name="keys_note">Ключи шифруются защищённым модулем этого телефона и никогда его не покидают, кроме передачи провайдеру, которому принадлежат. Совет: добавьте второго агента того же провайдера с другой ролью, например адвоката дьявола.</string>
+    <string name="key_hint">Вставьте API-ключ</string>
+    <string name="key_help">Получить ключ: %1$s. Нажмите и удерживайте поле, чтобы вставить.</string>
+    <string name="key_title">Ключ %1$s</string>
+    <string name="key_saved">Ключ сохранён</string>
+    <string name="key_removed">Ключ удалён</string>
+    <string name="add_key_first">Сначала добавьте ключ %1$s</string>
+
+    <string name="name">Имя</string>
+    <string name="provider">Провайдер</string>
+    <string name="model">Модель</string>
+    <string name="model_hint">Название модели</string>
+    <string name="show_models">Показать модели для моего ключа</string>
+    <string name="models_failed">Не удалось загрузить модели</string>
+    <string name="no_models">Для этого ключа не найдено чат-моделей</string>
+    <string name="models_hint">Сначала новые. Выберите одну и нажмите «Сохранить».</string>
+    <string name="role_label">Роль: как должен думать этот агент</string>
+    <string name="role_hint">Например: внимательный проверяющий факты</string>
+    <string name="delete_agent_title">Удалить %1$s?</string>
+
+    <string name="history_empty_title">Вопросов пока нет</string>
+    <string name="history_empty_body">Здесь появятся ваши вопросы и ответы совета. Они хранятся только на этом телефоне.</string>
+    <string name="history_failed">ошибка</string>
+    <string name="clear_all">Очистить всю историю</string>
+    <string name="clear_all_title">Очистить всю историю?</string>
+    <string name="clear_all_body">Все сохранённые вопросы и ответы на этом телефоне будут удалены.</string>
+    <string name="history_tip">Совет: нажмите и удерживайте вопрос, чтобы удалить его.</string>
+    <string name="ask_again">Спросить снова</string>
+    <string name="delete_question_title">Удалить этот вопрос?</string>
+
+    <string name="err_unknown_provider">Неизвестный провайдер</string>
+    <string name="err_timeout">Время ожидания ответа истекло</string>
+    <string name="err_no_connection">Нет соединения: %1$s</string>
+    <string name="err_unreadable">Не удалось прочитать ответ (%1$s)</string>
+    <string name="err_claude_declined">Claude отказался отвечать на этот вопрос</string>
+    <string name="err_chatgpt_declined">ChatGPT отказался: %1$s</string>
+    <string name="err_gemini_blocked">Gemini заблокировал вопрос (%1$s)</string>
+    <string name="err_gemini_declined">Gemini отказался отвечать на этот вопрос</string>
+    <string name="err_empty">Пустой ответ</string>
+    <string name="reply_cut_off">[Ответ обрезан из-за ограничения длины]</string>
+    <string name="err_key_refused">Ключ не принят (%1$d)</string>
+    <string name="err_model_not_found">Модель не найдена (404)</string>
+    <string name="err_rate_limit">Превышен лимит запросов или закончились средства (429)</string>
+    <string name="err_provider">Ошибка на стороне провайдера (%1$d)</string>
+    <string name="err_refused">Запрос отклонён (%1$d)</string>
+    <string name="err_with_detail">%1$s: %2$s</string>
+</resources>

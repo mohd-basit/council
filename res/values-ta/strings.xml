@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Council</string>
+    <string name="back">பின்செல்</string>
+    <string name="back_to">"‹  %1$s"</string>
+    <string name="tab_ask">கேள்</string>
+    <string name="tab_agents">ஏஜென்ட்கள்</string>
+    <string name="tab_history">வரலாறு</string>
+    <string name="selected_cd">%1$s, தேர்ந்தெடுக்கப்பட்டது</string>
+    <string name="cancel">ரத்துசெய்</string>
+    <string name="save">சேமி</string>
+    <string name="saved">சேமிக்கப்பட்டது</string>
+    <string name="delete">நீக்கு</string>
+    <string name="remove">அகற்று</string>
+    <string name="change">மாற்று</string>
+    <string name="clear">அழி</string>
+    <string name="copy">நகலெடு</string>
+    <string name="share">பகிர்</string>
+    <string name="loading">ஏற்றுகிறது…</string>
+    <string name="a11y_show_options">விருப்பங்களைக் காட்டு</string>
+
+    <string name="role_claude">கவனமாகச் சிந்திப்பவர். உண்மைகள், தர்க்கம், விதிவிலக்குகளைச் சரிபார்க்கவும்; உறுதியில்லாதபோது நேரடியாகச் சொல்லவும்.</string>
+    <string name="role_chatgpt">நடைமுறை அறிவாளர். தெளிவான படிகள் அல்லது எடுத்துக்காட்டுகளுடன் செயல்படுத்தக்கூடிய பதில்களைத் தரவும்.</string>
+    <string name="role_gemini">ஆய்வாளர். மற்றவர்கள் தவறவிடக்கூடிய பரந்த அறிவு, மாற்று வழிகள், நன்மை தீமைகளை முன்வைக்கவும்.</string>
+    <string name="role_devil">எதிர்வாதி. மற்ற பதில்களில் உள்ள குறைகளையும் அபாயங்களையும் தேடவும்.</string>
+    <string name="agent_n">ஏஜென்ட் %1$d</string>
+    <string name="agent_default_name">ஏஜென்ட்</string>
+    <string name="needs_key">%1$s key தேவை</string>
+    <string name="pick_model">மாடலைத் தேர்ந்தெடுக்கவும்</string>
+
+    <string name="setup_title">உங்கள் ஏஜென்ட்களை அமைக்கவும்</string>
+    <string name="setup_body">Claude, ChatGPT அல்லது Gemini-க்கான API key-ஐச் சேர்க்கவும். நீங்கள் இயக்கும் ஒவ்வொரு ஏஜென்ட்டும் உங்கள் கேள்விக்குப் பதிலளித்து, மற்றவர்களின் பதில்களைப் படித்து, தன் பதிலை மேம்படுத்தும். பிறகு ஒருவர் சிறந்த பதிலை எழுதுவார்.</string>
+    <string name="setup_button">ஏஜென்ட்களை அமை</string>
+    <string name="welcome_title">உங்கள் குழுவிடம் கேளுங்கள்</string>
+    <string name="welcome_many">%1$s பதிலளித்து, ஒருவர் பதிலை மற்றவர் ஆய்வு செய்து, ஒரு சிறந்த பதிலில் உடன்படுவார்கள்.</string>
+    <string name="welcome_one">%1$s பதிலளிக்கும். விவாதிக்க மேலும் ஏஜென்ட்களை இயக்கவும்.</string>
+    <string name="try_asking">இப்படிக் கேட்டுப் பாருங்கள்</string>
+    <string-array name="examples">
+        <item>ப்ராடக்ட் டிசைனருக்கு எது சிறந்தது: MacBook Air அல்லது MacBook Pro?</item>
+        <item>₹20,000 பட்ஜெட்டில் Goa-வுக்கு 3 நாள் பயணத்தைத் திட்டமிடுங்கள்</item>
+        <item>Postgres-இல் row-level security-ஐ எளிய எடுத்துக்காட்டுடன் விளக்குங்கள்</item>
+        <item>இந்த யோசனையை மதிப்பாய்வு செய்யுங்கள்: குரல் குறிப்புகளைப் பணிகளாக மாற்றும் ஆப்ஸ்</item>
+    </string-array>
+    <string-array name="discussion_options">
+        <item>பதில் மட்டும்</item>
+        <item>1 மதிப்பாய்வுச் சுற்று</item>
+        <item>2 மதிப்பாய்வுச் சுற்றுகள்</item>
+    </string-array>
+    <string name="discussion_chip">"⇄  %1$s"</string>
+    <string name="discussion_cd">விவாதம்: %1$s. மாற்ற தட்டவும்</string>
+    <string name="discussion_title">விவாதம்</string>
+    <string name="final_by_chip">"★  இறுதி: %1$s"</string>
+    <string name="final_by_cd">இறுதிப் பதிலை எழுதுபவர் %1$s. மாற்ற தட்டவும்</string>
+    <string name="final_by_title">இறுதிப் பதிலை எழுதுபவர்</string>
+    <string name="mic_cd">உங்கள் கேள்வியைச் சொல்லுங்கள்</string>
+    <string name="hint_ask">எதையும் கேளுங்கள்…</string>
+    <string name="hint_ask_another">மற்றொரு கேள்வி கேளுங்கள்…</string>
+    <string name="stop">நிறுத்து</string>
+    <string name="ask_council">குழுவிடம் கேள்</string>
+    <string name="stopped">நிறுத்தப்பட்டது</string>
+    <string name="no_speech">இந்த ஃபோனில் பேச்சு அறிதல் இல்லை</string>
+    <string name="empty_question">முதலில் ஒரு கேள்வியைத் தட்டச்சு செய்யவும் அல்லது சொல்லவும்</string>
+
+    <string name="skipped">தவிர்க்கப்பட்டது (முந்தைய பதில் இல்லை)</string>
+    <string name="no_agent_answered">எந்த ஏஜென்ட்டாலும் பதிலளிக்க முடியவில்லை. காரணத்தை அறிய சுற்றுகளைத் திறக்கவும்.</string>
+    <string name="judge_failed">%1$s இறுதிப் பதிலை எழுத முடியவில்லை: %2$s</string>
+    <string name="went_wrong">ஏதோ தவறு நடந்தது: %1$s</string>
+    <string name="answering">பதிலளிக்கிறது…</string>
+    <string name="reviewing">மதிப்பாய்வு செய்கிறது…</string>
+    <string name="failed">தோல்வி</string>
+    <string name="done_in">"✓  %1$.1f வி."</string>
+    <string name="seconds">%1$.1f வி.</string>
+    <string name="working">செயல்படுகிறது…</string>
+    <string name="judge_writing">"★  %1$s சிறந்த பதிலை எழுதுகிறது…"</string>
+    <string name="writing_best">அனைவரின் பதில்களிலிருந்தும் சிறந்த பதில் எழுதப்படுகிறது…</string>
+
+    <string name="best_answer">சிறந்த பதில்</string>
+    <string name="first_answers">முதல் பதில்கள்</string>
+    <string name="review_n">மதிப்பாய்வு %1$d</string>
+    <string name="answer_from">பதில் · %1$s</string>
+    <string name="best_answer_by">சிறந்த பதில் · %1$s</string>
+    <string name="share_answer">பதிலைப் பகிர்</string>
+    <string name="copied_answer">பதில் நகலெடுக்கப்பட்டது</string>
+    <string name="copied_answer_from">%1$s-இன் பதில் நகலெடுக்கப்பட்டது</string>
+    <string name="show_more">மேலும் காட்டு</string>
+    <string name="show_less">குறைவாகக் காட்டு</string>
+    <string name="answer_title">பதில்</string>
+
+    <string name="report">புகாரளி</string>
+    <string name="reported">புகாரளிக்கப்பட்டது</string>
+    <string name="report_cd">%1$s-இன் பதிலைப் புகாரளி</string>
+    <string name="reported_cd">%1$s-இன் பதில் புகாரளிக்கப்பட்டது</string>
+    <string name="report_question">இந்தப் பதிலில் என்ன தவறு?</string>
+    <string-array name="report_reasons">
+        <item>தீங்கானது அல்லது ஆபத்தானது</item>
+        <item>வெறுப்பூட்டுவது அல்லது துன்புறுத்துவது</item>
+        <item>பாலியல் உள்ளடக்கம்</item>
+        <item>தவறானது அல்லது தவறாக வழிநடத்துவது</item>
+        <item>வேறு ஏதோ</item>
+    </string-array>
+    <string name="report_confirm_title">இந்தப் புகாரை அனுப்பவா?</string>
+    <string name="report_confirm_body">Council டெவலப்பருக்கான புகாருடன் உங்கள் மின்னஞ்சல் ஆப்ஸ் திறக்கும்: காரணம், உங்கள் கேள்வி மற்றும் இந்தப் பதில். அனுப்பும் முன் அதைப் படித்து மாற்றலாம். நீங்கள் அனுப்பும் வரை எதுவும் அனுப்பப்படாது.</string>
+    <string name="write_email">மின்னஞ்சல் எழுது</string>
+    <string name="no_email_app">மின்னஞ்சல் ஆப்ஸ் எதுவும் இல்லை. புகார் நகலெடுக்கப்பட்டது; அதை ஒரு மின்னஞ்சலில் ஒட்டவும்.</string>
+
+    <string name="add_agent">"+  ஏஜென்ட்டைச் சேர்"</string>
+    <string name="api_keys">API keys</string>
+    <string name="key_saved_as">"சேமிக்கப்பட்டது  %1$s"</string>
+    <string name="key_not_added">சேர்க்கப்படவில்லை</string>
+    <string name="add_key">Key சேர்</string>
+    <string name="keys_note">Key-கள் இந்த ஃபோனின் பாதுகாப்பான வன்பொருளால் என்க்ரிப்ட் செய்யப்படுகின்றன, அவை உரிய வழங்குநரைத் தவிர வேறு எங்கும் செல்லாது. உதவிக்குறிப்பு: அதே வழங்குநரிடமிருந்து வேறு பாத்திரத்துடன் இரண்டாவது ஏஜென்ட்டைச் சேர்க்கவும், எ.கா. எதிர்வாதி.</string>
+    <string name="key_hint">உங்கள் API key-ஐ ஒட்டவும்</string>
+    <string name="key_help">இங்கே பெறலாம்: %1$s. ஒட்ட பெட்டியை அழுத்திப் பிடிக்கவும்.</string>
+    <string name="key_title">%1$s key</string>
+    <string name="key_saved">Key சேமிக்கப்பட்டது</string>
+    <string name="key_removed">Key அகற்றப்பட்டது</string>
+    <string name="add_key_first">முதலில் %1$s key-ஐச் சேர்க்கவும்</string>
+
+    <string name="name">பெயர்</string>
+    <string name="provider">வழங்குநர்</string>
+    <string name="model">மாடல்</string>
+    <string name="model_hint">மாடல் பெயர்</string>
+    <string name="show_models">என் key-க்கான மாடல்களைக் காட்டு</string>
+    <string name="models_failed">மாடல்களை ஏற்ற முடியவில்லை</string>
+    <string name="no_models">இந்த key-க்கு சாட் மாடல்கள் எதுவும் இல்லை</string>
+    <string name="models_hint">புதியவை முதலில். ஒன்றைத் தட்டி, பிறகு சேமிக்கவும்.</string>
+    <string name="role_label">பாத்திரம்: இந்த ஏஜென்ட் எப்படிச் சிந்திக்க வேண்டும்</string>
+    <string name="role_hint">எடுத்துக்காட்டு: கவனமான உண்மைச் சரிபார்ப்பாளர்</string>
+    <string name="delete_agent_title">%1$s-ஐ நீக்கவா?</string>
+
+    <string name="history_empty_title">இன்னும் கேள்விகள் இல்லை</string>
+    <string name="history_empty_body">உங்கள் கேள்விகளும் குழுவின் பதில்களும் இங்கே காட்டப்படும். அவை இந்த ஃபோனில் மட்டுமே வைக்கப்படும்.</string>
+    <string name="history_failed">தோல்வி</string>
+    <string name="clear_all">எல்லா வரலாற்றையும் அழி</string>
+    <string name="clear_all_title">எல்லா வரலாற்றையும் அழிக்கவா?</string>
+    <string name="clear_all_body">இந்த ஃபோனில் சேமிக்கப்பட்ட ஒவ்வொரு கேள்வியும் பதிலும் நீக்கப்படும்.</string>
+    <string name="history_tip">உதவிக்குறிப்பு: ஒரு கேள்வியை நீக்க அதை அழுத்திப் பிடிக்கவும்.</string>
+    <string name="ask_again">மீண்டும் கேள்</string>
+    <string name="delete_question_title">இந்தக் கேள்வியை நீக்கவா?</string>
+
+    <string name="err_unknown_provider">தெரியாத வழங்குநர்</string>
+    <string name="err_timeout">பதிலுக்காகக் காத்திருந்து நேரம் முடிந்தது</string>
+    <string name="err_no_connection">இணைப்பு இல்லை: %1$s</string>
+    <string name="err_unreadable">பதிலைப் படிக்க முடியவில்லை (%1$s)</string>
+    <string name="err_claude_declined">Claude இதற்குப் பதிலளிக்க மறுத்தது</string>
+    <string name="err_chatgpt_declined">ChatGPT மறுத்தது: %1$s</string>
+    <string name="err_gemini_blocked">Gemini கேள்வியைத் தடுத்தது (%1$s)</string>
+    <string name="err_gemini_declined">Gemini இதற்குப் பதிலளிக்க மறுத்தது</string>
+    <string name="err_empty">வெற்றுப் பதில்</string>
+    <string name="reply_cut_off">[நீள வரம்பில் பதில் துண்டிக்கப்பட்டது]</string>
+    <string name="err_key_refused">Key ஏற்கப்படவில்லை (%1$d)</string>
+    <string name="err_model_not_found">மாடல் கிடைக்கவில்லை (404)</string>
+    <string name="err_rate_limit">வரம்பு மீறியது அல்லது கிரெடிட் இல்லை (429)</string>
+    <string name="err_provider">வழங்குநரிடம் பிழை (%1$d)</string>
+    <string name="err_refused">கோரிக்கை மறுக்கப்பட்டது (%1$d)</string>
+    <string name="err_with_detail">%1$s: %2$s</string>
+</resources>

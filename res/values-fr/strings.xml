@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Council</string>
+    <string name="back">Retour</string>
+    <string name="back_to">"‹  %1$s"</string>
+    <string name="tab_ask">Demander</string>
+    <string name="tab_agents">Agents</string>
+    <string name="tab_history">Historique</string>
+    <string name="selected_cd">%1$s, sélectionné</string>
+    <string name="cancel">Annuler</string>
+    <string name="save">Enregistrer</string>
+    <string name="saved">Enregistré</string>
+    <string name="delete">Supprimer</string>
+    <string name="remove">Retirer</string>
+    <string name="change">Modifier</string>
+    <string name="clear">Effacer</string>
+    <string name="copy">Copier</string>
+    <string name="share">Partager</string>
+    <string name="loading">Chargement…</string>
+    <string name="a11y_show_options">afficher les options</string>
+
+    <string name="role_claude">Raisonneur rigoureux. Vérifie les faits, la logique et les cas limites ; dis clairement quand quelque chose est incertain.</string>
+    <string name="role_chatgpt">Généraliste pratique. Donne des réponses claires et concrètes, avec des étapes ou des exemples.</string>
+    <string name="role_gemini">Chercheur. Apporte une vaste culture, des alternatives et des compromis que les autres pourraient manquer.</string>
+    <string name="role_devil">Avocat du diable. Cherche les faiblesses et les risques dans les autres réponses.</string>
+    <string name="agent_n">Agent %1$d</string>
+    <string name="agent_default_name">Agent</string>
+    <string name="needs_key">Clé %1$s requise</string>
+    <string name="pick_model">Choisissez un modèle</string>
+
+    <string name="setup_title">Configurez vos agents</string>
+    <string name="setup_body">Ajoutez une clé d\'API pour Claude, ChatGPT ou Gemini. Chaque agent activé répond à votre question, lit les réponses des autres et améliore la sienne. Puis l\'un d\'eux rédige la meilleure réponse.</string>
+    <string name="setup_button">Configurer les agents</string>
+    <string name="welcome_title">Interrogez votre conseil</string>
+    <string name="welcome_many">%1$s répondent, se relisent mutuellement et s\'accordent sur une meilleure réponse.</string>
+    <string name="welcome_one">%1$s va répondre. Activez d\'autres agents pour qu\'ils en discutent.</string>
+    <string name="try_asking">Essayez de demander</string>
+    <string-array name="examples">
+        <item>Pour un designer produit, vaut-il mieux un MacBook Air ou un MacBook Pro ?</item>
+        <item>Prévois un voyage de 3 jours à Goa avec un budget de ₹20 000</item>
+        <item>Explique la sécurité au niveau des lignes dans Postgres avec un exemple simple</item>
+        <item>Évalue cette idée : une appli qui transforme les notes vocales en tâches</item>
+    </string-array>
+    <string-array name="discussion_options">
+        <item>Réponse seule</item>
+        <item>1 tour de relecture</item>
+        <item>2 tours de relecture</item>
+    </string-array>
+    <string name="discussion_chip">"⇄  %1$s"</string>
+    <string name="discussion_cd">Discussion : %1$s. Appuyez pour modifier</string>
+    <string name="discussion_title">Discussion</string>
+    <string name="final_by_chip">"★  Finale par %1$s"</string>
+    <string name="final_by_cd">Réponse finale rédigée par %1$s. Appuyez pour modifier</string>
+    <string name="final_by_title">Réponse finale rédigée par</string>
+    <string name="mic_cd">Dicter votre question</string>
+    <string name="hint_ask">Posez une question…</string>
+    <string name="hint_ask_another">Posez une autre question…</string>
+    <string name="stop">Arrêter</string>
+    <string name="ask_council">Demander au conseil</string>
+    <string name="stopped">Arrêté</string>
+    <string name="no_speech">Pas de reconnaissance vocale sur ce téléphone</string>
+    <string name="empty_question">Écrivez ou dites d\'abord une question</string>
+
+    <string name="skipped">Ignoré (pas de réponse précédente)</string>
+    <string name="no_agent_answered">Aucun agent n\'a pu répondre. Ouvrez les tours pour voir pourquoi.</string>
+    <string name="judge_failed">%1$s n\'a pas pu rédiger la réponse finale : %2$s</string>
+    <string name="went_wrong">Un problème est survenu : %1$s</string>
+    <string name="answering">Réponse en cours…</string>
+    <string name="reviewing">Relecture…</string>
+    <string name="failed">Échec</string>
+    <string name="done_in">"✓  %1$.1f s"</string>
+    <string name="seconds">%1$.1f s</string>
+    <string name="working">en cours…</string>
+    <string name="judge_writing">"★  %1$s rédige la meilleure réponse…"</string>
+    <string name="writing_best">Rédaction de la meilleure réponse à partir de toutes les réponses…</string>
+
+    <string name="best_answer">Meilleure réponse</string>
+    <string name="first_answers">Premières réponses</string>
+    <string name="review_n">Relecture %1$d</string>
+    <string name="answer_from">Réponse · %1$s</string>
+    <string name="best_answer_by">Meilleure réponse · par %1$s</string>
+    <string name="share_answer">Partager la réponse</string>
+    <string name="copied_answer">Réponse copiée</string>
+    <string name="copied_answer_from">Réponse de %1$s copiée</string>
+    <string name="show_more">Afficher plus</string>
+    <string name="show_less">Afficher moins</string>
+    <string name="answer_title">Réponse</string>
+
+    <string name="report">Signaler</string>
+    <string name="reported">Signalé</string>
+    <string name="report_cd">Signaler la réponse de %1$s</string>
+    <string name="reported_cd">Réponse de %1$s signalée</string>
+    <string name="report_question">Quel est le problème avec cette réponse ?</string>
+    <string-array name="report_reasons">
+        <item>Nuisible ou dangereux</item>
+        <item>Haineux ou harcelant</item>
+        <item>Contenu sexuel</item>
+        <item>Faux ou trompeur</item>
+        <item>Autre chose</item>
+    </string-array>
+    <string name="report_confirm_title">Envoyer ce signalement ?</string>
+    <string name="report_confirm_body">Votre appli de messagerie s\'ouvre avec un signalement pour le développeur de Council : le motif, votre question et cette réponse. Vous pouvez le lire et le modifier avant l\'envoi. Rien n\'est envoyé tant que vous ne l\'envoyez pas.</string>
+    <string name="write_email">Écrire l\'e-mail</string>
+    <string name="no_email_app">Aucune appli de messagerie trouvée. Le signalement est copié ; collez-le dans un e-mail.</string>
+
+    <string name="add_agent">"+  Ajouter un agent"</string>
+    <string name="api_keys">Clés d\'API</string>
+    <string name="key_saved_as">"Enregistrée  %1$s"</string>
+    <string name="key_not_added">Non ajoutée</string>
+    <string name="add_key">Ajouter une clé</string>
+    <string name="keys_note">Les clés sont chiffrées par le matériel sécurisé de ce téléphone et ne le quittent jamais, sauf vers le fournisseur auquel elles appartiennent. Astuce : ajoutez un second agent du même fournisseur avec un autre rôle, comme avocat du diable.</string>
+    <string name="key_hint">Collez votre clé d\'API</string>
+    <string name="key_help">Obtenez-en une sur %1$s. Appuyez longuement sur le champ pour coller.</string>
+    <string name="key_title">Clé %1$s</string>
+    <string name="key_saved">Clé enregistrée</string>
+    <string name="key_removed">Clé retirée</string>
+    <string name="add_key_first">Ajoutez d\'abord une clé %1$s</string>
+
+    <string name="name">Nom</string>
+    <string name="provider">Fournisseur</string>
+    <string name="model">Modèle</string>
+    <string name="model_hint">Nom du modèle</string>
+    <string name="show_models">Voir les modèles de ma clé</string>
+    <string name="models_failed">Impossible de charger les modèles</string>
+    <string name="no_models">Aucun modèle de chat trouvé pour cette clé</string>
+    <string name="models_hint">Les plus récents d\'abord. Touchez-en un, puis Enregistrer.</string>
+    <string name="role_label">Rôle : comment cet agent doit réfléchir</string>
+    <string name="role_hint">Par exemple : vérificateur de faits rigoureux</string>
+    <string name="delete_agent_title">Supprimer %1$s ?</string>
+
+    <string name="history_empty_title">Aucune question pour l\'instant</string>
+    <string name="history_empty_body">Vos questions et les réponses du conseil s\'afficheront ici. Elles restent uniquement sur ce téléphone.</string>
+    <string name="history_failed">échec</string>
+    <string name="clear_all">Effacer tout l\'historique</string>
+    <string name="clear_all_title">Effacer tout l\'historique ?</string>
+    <string name="clear_all_body">Toutes les questions et réponses enregistrées sur ce téléphone seront supprimées.</string>
+    <string name="history_tip">Astuce : appuyez longuement sur une question pour la supprimer.</string>
+    <string name="ask_again">Redemander</string>
+    <string name="delete_question_title">Supprimer cette question ?</string>
+
+    <string name="err_unknown_provider">Fournisseur inconnu</string>
+    <string name="err_timeout">Délai dépassé en attendant la réponse</string>
+    <string name="err_no_connection">Pas de connexion : %1$s</string>
+    <string name="err_unreadable">Impossible de lire la réponse (%1$s)</string>
+    <string name="err_claude_declined">Claude a refusé de répondre à celle-ci</string>
+    <string name="err_chatgpt_declined">ChatGPT a refusé : %1$s</string>
+    <string name="err_gemini_blocked">Gemini a bloqué la question (%1$s)</string>
+    <string name="err_gemini_declined">Gemini a refusé de répondre à celle-ci</string>
+    <string name="err_empty">Réponse vide</string>
+    <string name="reply_cut_off">[Réponse coupée à la limite de longueur]</string>
+    <string name="err_key_refused">Clé refusée (%1$d)</string>
+    <string name="err_model_not_found">Modèle introuvable (404)</string>
+    <string name="err_rate_limit">Limite de requêtes atteinte ou crédit épuisé (429)</string>
+    <string name="err_provider">Erreur chez le fournisseur (%1$d)</string>
+    <string name="err_refused">Requête refusée (%1$d)</string>
+    <string name="err_with_detail">%1$s : %2$s</string>
+</resources>

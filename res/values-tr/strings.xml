@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Council</string>
+    <string name="back">Geri</string>
+    <string name="back_to">"‹  %1$s"</string>
+    <string name="tab_ask">Sor</string>
+    <string name="tab_agents">Ajanlar</string>
+    <string name="tab_history">Geçmiş</string>
+    <string name="selected_cd">%1$s, seçili</string>
+    <string name="cancel">İptal</string>
+    <string name="save">Kaydet</string>
+    <string name="saved">Kaydedildi</string>
+    <string name="delete">Sil</string>
+    <string name="remove">Kaldır</string>
+    <string name="change">Değiştir</string>
+    <string name="clear">Temizle</string>
+    <string name="copy">Kopyala</string>
+    <string name="share">Paylaş</string>
+    <string name="loading">Yükleniyor…</string>
+    <string name="a11y_show_options">seçenekleri göster</string>
+
+    <string name="role_claude">Dikkatli düşünür. Gerçekleri, mantığı ve uç durumları kontrol et; bir şey belirsizse bunu açıkça söyle.</string>
+    <string name="role_chatgpt">Pratik genelci. Somut adımlar veya örneklerle net, uygulanabilir yanıtlar ver.</string>
+    <string name="role_gemini">Araştırmacı. Diğerlerinin gözden kaçırabileceği geniş bilgi, alternatifler ve artı-eksileri getir.</string>
+    <string name="role_devil">Şeytanın avukatı. Diğer yanıtlardaki zayıflıkları ve riskleri ara.</string>
+    <string name="agent_n">Ajan %1$d</string>
+    <string name="agent_default_name">Ajan</string>
+    <string name="needs_key">%1$s anahtarı gerekli</string>
+    <string name="pick_model">Bir model seçin</string>
+
+    <string name="setup_title">Ajanlarınızı kurun</string>
+    <string name="setup_body">Claude, ChatGPT veya Gemini için bir API anahtarı ekleyin. Açtığınız her ajan sorunuzu yanıtlar, diğerlerinin yanıtlarını okur ve kendi yanıtını geliştirir. Sonra biri en iyi yanıtı yazar.</string>
+    <string name="setup_button">Ajanları kur</string>
+    <string name="welcome_title">Konseyinize sorun</string>
+    <string name="welcome_many">%1$s yanıtlar, birbirini değerlendirir ve en iyi tek yanıtta uzlaşır.</string>
+    <string name="welcome_one">%1$s yanıtlayacak. Tartışmaları için daha fazla ajan açın.</string>
+    <string name="try_asking">Şunu sormayı deneyin</string>
+    <string-array name="examples">
+        <item>Ürün tasarımcısı için hangisi daha iyi: MacBook Air mı, MacBook Pro mu?</item>
+        <item>₹20.000 bütçeyle 3 günlük bir Goa gezisi planla</item>
+        <item>Postgres\'te satır düzeyinde güvenliği basit bir örnekle açıkla</item>
+        <item>Bu fikri değerlendir: sesli notları görevlere dönüştüren bir uygulama</item>
+    </string-array>
+    <string-array name="discussion_options">
+        <item>Yalnızca yanıt</item>
+        <item>1 değerlendirme turu</item>
+        <item>2 değerlendirme turu</item>
+    </string-array>
+    <string name="discussion_chip">"⇄  %1$s"</string>
+    <string name="discussion_cd">Tartışma: %1$s. Değiştirmek için dokunun</string>
+    <string name="discussion_title">Tartışma</string>
+    <string name="final_by_chip">"★  Son yanıt: %1$s"</string>
+    <string name="final_by_cd">Son yanıtı %1$s yazıyor. Değiştirmek için dokunun</string>
+    <string name="final_by_title">Son yanıtı kim yazsın</string>
+    <string name="mic_cd">Sorunuzu söyleyin</string>
+    <string name="hint_ask">Bir şey sorun…</string>
+    <string name="hint_ask_another">Başka bir soru sorun…</string>
+    <string name="stop">Durdur</string>
+    <string name="ask_council">Konseye sor</string>
+    <string name="stopped">Durduruldu</string>
+    <string name="no_speech">Bu telefonda konuşma tanıma yok</string>
+    <string name="empty_question">Önce bir soru yazın veya söyleyin</string>
+
+    <string name="skipped">Atlandı (önceki yanıt yok)</string>
+    <string name="no_agent_answered">Hiçbir ajan yanıt veremedi. Nedenini görmek için turları açın.</string>
+    <string name="judge_failed">%1$s son yanıtı yazamadı: %2$s</string>
+    <string name="went_wrong">Bir sorun oluştu: %1$s</string>
+    <string name="answering">Yanıtlıyor…</string>
+    <string name="reviewing">Değerlendiriyor…</string>
+    <string name="failed">Başarısız</string>
+    <string name="done_in">"✓  %1$.1f sn"</string>
+    <string name="seconds">%1$.1f sn</string>
+    <string name="working">çalışıyor…</string>
+    <string name="judge_writing">"★  %1$s en iyi yanıtı yazıyor…"</string>
+    <string name="writing_best">Herkesin yanıtlarından en iyi yanıt yazılıyor…</string>
+
+    <string name="best_answer">En iyi yanıt</string>
+    <string name="first_answers">İlk yanıtlar</string>
+    <string name="review_n">Değerlendirme %1$d</string>
+    <string name="answer_from">Yanıt · %1$s</string>
+    <string name="best_answer_by">En iyi yanıt · %1$s</string>
+    <string name="share_answer">Yanıtı paylaş</string>
+    <string name="copied_answer">Yanıt kopyalandı</string>
+    <string name="copied_answer_from">%1$s yanıtı kopyalandı</string>
+    <string name="show_more">Daha fazla göster</string>
+    <string name="show_less">Daha az göster</string>
+    <string name="answer_title">Yanıt</string>
+
+    <string name="report">Bildir</string>
+    <string name="reported">Bildirildi</string>
+    <string name="report_cd">%1$s yanıtını bildir</string>
+    <string name="reported_cd">%1$s yanıtı bildirildi</string>
+    <string name="report_question">Bu yanıtta sorun ne?</string>
+    <string-array name="report_reasons">
+        <item>Zararlı veya tehlikeli</item>
+        <item>Nefret içeren veya taciz edici</item>
+        <item>Cinsel içerik</item>
+        <item>Yanlış veya yanıltıcı</item>
+        <item>Başka bir şey</item>
+    </string-array>
+    <string name="report_confirm_title">Bu bildirim gönderilsin mi?</string>
+    <string name="report_confirm_body">E-posta uygulamanız Council geliştiricisine bir bildirimle açılır: neden, sorunuz ve bu yanıt. Göndermeden önce okuyup değiştirebilirsiniz. Siz göndermeden hiçbir şey gönderilmez.</string>
+    <string name="write_email">E-posta yaz</string>
+    <string name="no_email_app">E-posta uygulaması bulunamadı. Bildirim kopyalandı; bir e-postaya yapıştırın.</string>
+
+    <string name="add_agent">"+  Ajan ekle"</string>
+    <string name="api_keys">API anahtarları</string>
+    <string name="key_saved_as">"Kayıtlı  %1$s"</string>
+    <string name="key_not_added">Eklenmedi</string>
+    <string name="add_key">Anahtar ekle</string>
+    <string name="keys_note">Anahtarlar bu telefonun güvenli donanımıyla şifrelenir ve ait oldukları sağlayıcı dışında hiçbir yere gitmez. İpucu: aynı sağlayıcıdan farklı rolde ikinci bir ajan ekleyin, örneğin şeytanın avukatı.</string>
+    <string name="key_hint">API anahtarınızı yapıştırın</string>
+    <string name="key_help">Şuradan alın: %1$s. Yapıştırmak için kutuya uzun basın.</string>
+    <string name="key_title">%1$s anahtarı</string>
+    <string name="key_saved">Anahtar kaydedildi</string>
+    <string name="key_removed">Anahtar kaldırıldı</string>
+    <string name="add_key_first">Önce bir %1$s anahtarı ekleyin</string>
+
+    <string name="name">Ad</string>
+    <string name="provider">Sağlayıcı</string>
+    <string name="model">Model</string>
+    <string name="model_hint">Model adı</string>
+    <string name="show_models">Anahtarımın modellerini göster</string>
+    <string name="models_failed">Modeller yüklenemedi</string>
+    <string name="no_models">Bu anahtar için sohbet modeli bulunamadı</string>
+    <string name="models_hint">En yeniler önce. Birine dokunun, sonra Kaydet\'e basın.</string>
+    <string name="role_label">Rol: bu ajan nasıl düşünmeli</string>
+    <string name="role_hint">Örneğin: titiz bir doğruluk denetçisi</string>
+    <string name="delete_agent_title">%1$s silinsin mi?</string>
+
+    <string name="history_empty_title">Henüz soru yok</string>
+    <string name="history_empty_body">Sorularınız ve konseyin yanıtları burada görünür. Yalnızca bu telefonda saklanır.</string>
+    <string name="history_failed">başarısız</string>
+    <string name="clear_all">Tüm geçmişi temizle</string>
+    <string name="clear_all_title">Tüm geçmiş temizlensin mi?</string>
+    <string name="clear_all_body">Bu, bu telefondaki kayıtlı tüm soru ve yanıtları siler.</string>
+    <string name="history_tip">İpucu: silmek için bir soruya uzun basın.</string>
+    <string name="ask_again">Yeniden sor</string>
+    <string name="delete_question_title">Bu soru silinsin mi?</string>
+
+    <string name="err_unknown_provider">Bilinmeyen sağlayıcı</string>
+    <string name="err_timeout">Yanıt beklenirken zaman aşımı</string>
+    <string name="err_no_connection">Bağlantı yok: %1$s</string>
+    <string name="err_unreadable">Yanıt okunamadı (%1$s)</string>
+    <string name="err_claude_declined">Claude bu soruyu yanıtlamayı reddetti</string>
+    <string name="err_chatgpt_declined">ChatGPT reddetti: %1$s</string>
+    <string name="err_gemini_blocked">Gemini soruyu engelledi (%1$s)</string>
+    <string name="err_gemini_declined">Gemini bu soruyu yanıtlamayı reddetti</string>
+    <string name="err_empty">Boş yanıt</string>
+    <string name="reply_cut_off">[Yanıt uzunluk sınırında kesildi]</string>
+    <string name="err_key_refused">Anahtar kabul edilmedi (%1$d)</string>
+    <string name="err_model_not_found">Model bulunamadı (404)</string>
+    <string name="err_rate_limit">İstek sınırı aşıldı veya kredi kalmadı (429)</string>
+    <string name="err_provider">Sağlayıcıda bir hata oluştu (%1$d)</string>
+    <string name="err_refused">İstek reddedildi (%1$d)</string>
+    <string name="err_with_detail">%1$s: %2$s</string>
+</resources>

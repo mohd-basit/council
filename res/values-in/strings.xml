@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Council</string>
+    <string name="back">Kembali</string>
+    <string name="back_to">"‹  %1$s"</string>
+    <string name="tab_ask">Tanya</string>
+    <string name="tab_agents">Agen</string>
+    <string name="tab_history">Riwayat</string>
+    <string name="selected_cd">%1$s, dipilih</string>
+    <string name="cancel">Batal</string>
+    <string name="save">Simpan</string>
+    <string name="saved">Tersimpan</string>
+    <string name="delete">Hapus</string>
+    <string name="remove">Hapus</string>
+    <string name="change">Ubah</string>
+    <string name="clear">Bersihkan</string>
+    <string name="copy">Salin</string>
+    <string name="share">Bagikan</string>
+    <string name="loading">Memuat…</string>
+    <string name="a11y_show_options">tampilkan opsi</string>
+
+    <string name="role_claude">Pemikir cermat. Periksa fakta, logika, dan kasus khusus; katakan terus terang jika sesuatu belum pasti.</string>
+    <string name="role_chatgpt">Generalis praktis. Berikan jawaban yang jelas dan bisa langsung dipakai, dengan langkah atau contoh konkret.</string>
+    <string name="role_gemini">Peneliti. Bawa pengetahuan luas, alternatif, dan pertimbangan untung-rugi yang mungkin terlewat oleh yang lain.</string>
+    <string name="role_devil">Pihak penentang. Cari kelemahan dan risiko dalam jawaban lainnya.</string>
+    <string name="agent_n">Agen %1$d</string>
+    <string name="agent_default_name">Agen</string>
+    <string name="needs_key">Perlu kunci %1$s</string>
+    <string name="pick_model">Pilih model</string>
+
+    <string name="setup_title">Siapkan agen Anda</string>
+    <string name="setup_body">Tambahkan kunci API untuk Claude, ChatGPT, atau Gemini. Setiap agen yang aktif menjawab pertanyaan Anda, membaca jawaban yang lain, dan memperbaiki jawabannya sendiri. Lalu satu agen menulis jawaban terbaik.</string>
+    <string name="setup_button">Siapkan agen</string>
+    <string name="welcome_title">Tanya dewan Anda</string>
+    <string name="welcome_many">%1$s menjawab, saling meninjau, dan menyepakati satu jawaban terbaik.</string>
+    <string name="welcome_one">%1$s akan menjawab. Aktifkan agen lain agar mereka bisa berdiskusi.</string>
+    <string name="try_asking">Coba tanyakan</string>
+    <string-array name="examples">
+        <item>Mana yang lebih baik untuk desainer produk: MacBook Air atau MacBook Pro?</item>
+        <item>Rencanakan perjalanan 3 hari ke Goa dengan anggaran ₹20.000</item>
+        <item>Jelaskan row-level security di Postgres dengan contoh sederhana</item>
+        <item>Tinjau ide ini: aplikasi yang mengubah catatan suara menjadi tugas</item>
+    </string-array>
+    <string-array name="discussion_options">
+        <item>Jawab saja</item>
+        <item>1 putaran tinjauan</item>
+        <item>2 putaran tinjauan</item>
+    </string-array>
+    <string name="discussion_chip">"⇄  %1$s"</string>
+    <string name="discussion_cd">Diskusi: %1$s. Ketuk untuk mengubah</string>
+    <string name="discussion_title">Diskusi</string>
+    <string name="final_by_chip">"★  Final oleh %1$s"</string>
+    <string name="final_by_cd">Jawaban final ditulis oleh %1$s. Ketuk untuk mengubah</string>
+    <string name="final_by_title">Jawaban final ditulis oleh</string>
+    <string name="mic_cd">Ucapkan pertanyaan Anda</string>
+    <string name="hint_ask">Tanyakan apa saja…</string>
+    <string name="hint_ask_another">Ajukan pertanyaan lain…</string>
+    <string name="stop">Berhenti</string>
+    <string name="ask_council">Tanya dewan</string>
+    <string name="stopped">Dihentikan</string>
+    <string name="no_speech">Tidak ada pengenalan suara di ponsel ini</string>
+    <string name="empty_question">Ketik atau ucapkan pertanyaan terlebih dahulu</string>
+
+    <string name="skipped">Dilewati (tidak ada jawaban sebelumnya)</string>
+    <string name="no_agent_answered">Tidak ada agen yang bisa menjawab. Buka putaran untuk melihat alasannya.</string>
+    <string name="judge_failed">%1$s tidak bisa menulis jawaban final: %2$s</string>
+    <string name="went_wrong">Terjadi masalah: %1$s</string>
+    <string name="answering">Menjawab…</string>
+    <string name="reviewing">Meninjau…</string>
+    <string name="failed">Gagal</string>
+    <string name="done_in">"✓  %1$.1f dtk"</string>
+    <string name="seconds">%1$.1f dtk</string>
+    <string name="working">memproses…</string>
+    <string name="judge_writing">"★  %1$s sedang menulis jawaban terbaik…"</string>
+    <string name="writing_best">Menulis jawaban terbaik dari semua balasan…</string>
+
+    <string name="best_answer">Jawaban terbaik</string>
+    <string name="first_answers">Jawaban pertama</string>
+    <string name="review_n">Tinjauan %1$d</string>
+    <string name="answer_from">Jawaban · %1$s</string>
+    <string name="best_answer_by">Jawaban terbaik · oleh %1$s</string>
+    <string name="share_answer">Bagikan jawaban</string>
+    <string name="copied_answer">Jawaban disalin</string>
+    <string name="copied_answer_from">Jawaban %1$s disalin</string>
+    <string name="show_more">Tampilkan lebih banyak</string>
+    <string name="show_less">Tampilkan lebih sedikit</string>
+    <string name="answer_title">Jawaban</string>
+
+    <string name="report">Laporkan</string>
+    <string name="reported">Dilaporkan</string>
+    <string name="report_cd">Laporkan jawaban %1$s</string>
+    <string name="reported_cd">Jawaban %1$s dilaporkan</string>
+    <string name="report_question">Apa yang salah dengan jawaban ini?</string>
+    <string-array name="report_reasons">
+        <item>Berbahaya</item>
+        <item>Kebencian atau pelecehan</item>
+        <item>Konten seksual</item>
+        <item>Salah atau menyesatkan</item>
+        <item>Lainnya</item>
+    </string-array>
+    <string name="report_confirm_title">Kirim laporan ini?</string>
+    <string name="report_confirm_body">Aplikasi email Anda akan terbuka dengan laporan untuk developer Council: alasannya, pertanyaan Anda, dan jawaban ini. Anda bisa membaca dan mengubahnya sebelum mengirim. Tidak ada yang terkirim sampai Anda mengirimnya.</string>
+    <string name="write_email">Tulis email</string>
+    <string name="no_email_app">Aplikasi email tidak ditemukan. Laporan sudah disalin; tempelkan ke email.</string>
+
+    <string name="add_agent">"+  Tambah agen"</string>
+    <string name="api_keys">Kunci API</string>
+    <string name="key_saved_as">"Tersimpan  %1$s"</string>
+    <string name="key_not_added">Belum ditambahkan</string>
+    <string name="add_key">Tambah kunci</string>
+    <string name="keys_note">Kunci dienkripsi dengan hardware aman ponsel ini dan tidak pernah keluar dari ponsel, kecuali ke penyedia pemiliknya. Tips: tambahkan agen kedua dari penyedia yang sama dengan peran berbeda, misalnya sebagai pihak penentang.</string>
+    <string name="key_hint">Tempel kunci API Anda</string>
+    <string name="key_help">Dapatkan di %1$s. Tekan lama kotak untuk menempel.</string>
+    <string name="key_title">Kunci %1$s</string>
+    <string name="key_saved">Kunci disimpan</string>
+    <string name="key_removed">Kunci dihapus</string>
+    <string name="add_key_first">Tambahkan kunci %1$s terlebih dahulu</string>
+
+    <string name="name">Nama</string>
+    <string name="provider">Penyedia</string>
+    <string name="model">Model</string>
+    <string name="model_hint">Nama model</string>
+    <string name="show_models">Tampilkan model untuk kunci saya</string>
+    <string name="models_failed">Tidak dapat memuat model</string>
+    <string name="no_models">Tidak ada model chat untuk kunci ini</string>
+    <string name="models_hint">Terbaru di atas. Ketuk salah satu, lalu Simpan.</string>
+    <string name="role_label">Peran: cara agen ini berpikir</string>
+    <string name="role_hint">Contoh: pemeriksa fakta yang cermat</string>
+    <string name="delete_agent_title">Hapus %1$s?</string>
+
+    <string name="history_empty_title">Belum ada pertanyaan</string>
+    <string name="history_empty_body">Pertanyaan Anda dan jawaban dewan akan muncul di sini. Semuanya hanya disimpan di ponsel ini.</string>
+    <string name="history_failed">gagal</string>
+    <string name="clear_all">Hapus semua riwayat</string>
+    <string name="clear_all_title">Hapus semua riwayat?</string>
+    <string name="clear_all_body">Ini menghapus semua pertanyaan dan jawaban yang tersimpan di ponsel ini.</string>
+    <string name="history_tip">Tips: tekan lama pertanyaan untuk menghapusnya.</string>
+    <string name="ask_again">Tanya lagi</string>
+    <string name="delete_question_title">Hapus pertanyaan ini?</string>
+
+    <string name="err_unknown_provider">Penyedia tidak dikenal</string>
+    <string name="err_timeout">Waktu habis saat menunggu balasan</string>
+    <string name="err_no_connection">Tidak ada koneksi: %1$s</string>
+    <string name="err_unreadable">Tidak dapat membaca balasan (%1$s)</string>
+    <string name="err_claude_declined">Claude menolak menjawab pertanyaan ini</string>
+    <string name="err_chatgpt_declined">ChatGPT menolak: %1$s</string>
+    <string name="err_gemini_blocked">Gemini memblokir pertanyaan ini (%1$s)</string>
+    <string name="err_gemini_declined">Gemini menolak menjawab pertanyaan ini</string>
+    <string name="err_empty">Balasan kosong</string>
+    <string name="reply_cut_off">[Balasan terpotong di batas panjang]</string>
+    <string name="err_key_refused">Kunci tidak diterima (%1$d)</string>
+    <string name="err_model_not_found">Model tidak ditemukan (404)</string>
+    <string name="err_rate_limit">Batas permintaan tercapai atau kredit habis (429)</string>
+    <string name="err_provider">Penyedia mengalami error (%1$d)</string>
+    <string name="err_refused">Permintaan ditolak (%1$d)</string>
+    <string name="err_with_detail">%1$s: %2$s</string>
+</resources>

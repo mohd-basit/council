@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Council</string>
+    <string name="back">Voltar</string>
+    <string name="back_to">"‹  %1$s"</string>
+    <string name="tab_ask">Perguntar</string>
+    <string name="tab_agents">Agentes</string>
+    <string name="tab_history">Histórico</string>
+    <string name="selected_cd">%1$s, selecionado</string>
+    <string name="cancel">Cancelar</string>
+    <string name="save">Salvar</string>
+    <string name="saved">Salvo</string>
+    <string name="delete">Excluir</string>
+    <string name="remove">Remover</string>
+    <string name="change">Alterar</string>
+    <string name="clear">Limpar</string>
+    <string name="copy">Copiar</string>
+    <string name="share">Compartilhar</string>
+    <string name="loading">Carregando…</string>
+    <string name="a11y_show_options">mostrar opções</string>
+
+    <string name="role_claude">Raciocínio cuidadoso. Verifique fatos, lógica e casos extremos; diga claramente quando algo for incerto.</string>
+    <string name="role_chatgpt">Generalista prático. Dê respostas claras e úteis, com passos concretos ou exemplos.</string>
+    <string name="role_gemini">Pesquisador. Traga conhecimento amplo, alternativas e prós e contras que os outros possam não ver.</string>
+    <string name="role_devil">Advogado do diabo. Procure pontos fracos e riscos nas outras respostas.</string>
+    <string name="agent_n">Agente %1$d</string>
+    <string name="agent_default_name">Agente</string>
+    <string name="needs_key">Precisa de uma chave %1$s</string>
+    <string name="pick_model">Escolha um modelo</string>
+
+    <string name="setup_title">Configure seus agentes</string>
+    <string name="setup_body">Adicione uma chave de API do Claude, ChatGPT ou Gemini. Cada agente ativado responde à sua pergunta, lê as respostas dos outros e melhora a própria. Depois, um deles escreve a melhor resposta.</string>
+    <string name="setup_button">Configurar agentes</string>
+    <string name="welcome_title">Pergunte ao seu conselho</string>
+    <string name="welcome_many">%1$s respondem, revisam uns aos outros e chegam a uma melhor resposta.</string>
+    <string name="welcome_one">%1$s vai responder. Ative mais agentes para que eles discutam.</string>
+    <string name="try_asking">Experimente perguntar</string>
+    <string-array name="examples">
+        <item>O que é melhor para um designer de produto: MacBook Air ou MacBook Pro?</item>
+        <item>Planeje uma viagem de 3 dias para Goa com orçamento de ₹20.000</item>
+        <item>Explique a segurança em nível de linha no Postgres com um exemplo simples</item>
+        <item>Avalie esta ideia: um app que transforma notas de voz em tarefas</item>
+    </string-array>
+    <string-array name="discussion_options">
+        <item>Só responder</item>
+        <item>1 rodada de revisão</item>
+        <item>2 rodadas de revisão</item>
+    </string-array>
+    <string name="discussion_chip">"⇄  %1$s"</string>
+    <string name="discussion_cd">Discussão: %1$s. Toque para alterar</string>
+    <string name="discussion_title">Discussão</string>
+    <string name="final_by_chip">"★  Final por %1$s"</string>
+    <string name="final_by_cd">Resposta final escrita por %1$s. Toque para alterar</string>
+    <string name="final_by_title">Resposta final escrita por</string>
+    <string name="mic_cd">Fale sua pergunta</string>
+    <string name="hint_ask">Pergunte qualquer coisa…</string>
+    <string name="hint_ask_another">Faça outra pergunta…</string>
+    <string name="stop">Parar</string>
+    <string name="ask_council">Perguntar ao conselho</string>
+    <string name="stopped">Parado</string>
+    <string name="no_speech">Este celular não tem reconhecimento de voz</string>
+    <string name="empty_question">Digite ou fale uma pergunta primeiro</string>
+
+    <string name="skipped">Ignorado (sem resposta anterior)</string>
+    <string name="no_agent_answered">Nenhum agente conseguiu responder. Abra as rodadas para ver o motivo.</string>
+    <string name="judge_failed">%1$s não conseguiu escrever a resposta final: %2$s</string>
+    <string name="went_wrong">Algo deu errado: %1$s</string>
+    <string name="answering">Respondendo…</string>
+    <string name="reviewing">Revisando…</string>
+    <string name="failed">Falhou</string>
+    <string name="done_in">"✓  %1$.1f s"</string>
+    <string name="seconds">%1$.1f s</string>
+    <string name="working">trabalhando…</string>
+    <string name="judge_writing">"★  %1$s está escrevendo a melhor resposta…"</string>
+    <string name="writing_best">Escrevendo a melhor resposta a partir de todas as respostas…</string>
+
+    <string name="best_answer">Melhor resposta</string>
+    <string name="first_answers">Primeiras respostas</string>
+    <string name="review_n">Revisão %1$d</string>
+    <string name="answer_from">Resposta · %1$s</string>
+    <string name="best_answer_by">Melhor resposta · por %1$s</string>
+    <string name="share_answer">Compartilhar resposta</string>
+    <string name="copied_answer">Resposta copiada</string>
+    <string name="copied_answer_from">Resposta de %1$s copiada</string>
+    <string name="show_more">Mostrar mais</string>
+    <string name="show_less">Mostrar menos</string>
+    <string name="answer_title">Resposta</string>
+
+    <string name="report">Denunciar</string>
+    <string name="reported">Denunciado</string>
+    <string name="report_cd">Denunciar resposta de %1$s</string>
+    <string name="reported_cd">Resposta de %1$s denunciada</string>
+    <string name="report_question">Qual é o problema desta resposta?</string>
+    <string-array name="report_reasons">
+        <item>Prejudicial ou perigoso</item>
+        <item>Ódio ou assédio</item>
+        <item>Conteúdo sexual</item>
+        <item>Falso ou enganoso</item>
+        <item>Outro motivo</item>
+    </string-array>
+    <string name="report_confirm_title">Enviar esta denúncia?</string>
+    <string name="report_confirm_body">Seu app de e-mail abrirá com uma denúncia para o desenvolvedor do Council: o motivo, sua pergunta e esta resposta. Você pode ler e alterar antes de enviar. Nada é enviado até você enviar.</string>
+    <string name="write_email">Escrever e-mail</string>
+    <string name="no_email_app">Nenhum app de e-mail encontrado. A denúncia foi copiada; cole-a em um e-mail.</string>
+
+    <string name="add_agent">"+  Adicionar agente"</string>
+    <string name="api_keys">Chaves de API</string>
+    <string name="key_saved_as">"Salva  %1$s"</string>
+    <string name="key_not_added">Não adicionada</string>
+    <string name="add_key">Adicionar chave</string>
+    <string name="keys_note">As chaves são criptografadas pelo hardware seguro deste celular e nunca saem dele, exceto para o provedor a que pertencem. Dica: adicione um segundo agente do mesmo provedor com outro papel, como advogado do diabo.</string>
+    <string name="key_hint">Cole sua chave de API</string>
+    <string name="key_help">Obtenha uma em %1$s. Toque e segure a caixa para colar.</string>
+    <string name="key_title">Chave %1$s</string>
+    <string name="key_saved">Chave salva</string>
+    <string name="key_removed">Chave removida</string>
+    <string name="add_key_first">Adicione primeiro uma chave %1$s</string>
+
+    <string name="name">Nome</string>
+    <string name="provider">Provedor</string>
+    <string name="model">Modelo</string>
+    <string name="model_hint">Nome do modelo</string>
+    <string name="show_models">Mostrar modelos da minha chave</string>
+    <string name="models_failed">Não foi possível carregar os modelos</string>
+    <string name="no_models">Nenhum modelo de chat encontrado para esta chave</string>
+    <string name="models_hint">Mais recentes primeiro. Toque em um e depois em Salvar.</string>
+    <string name="role_label">Papel: como este agente deve pensar</string>
+    <string name="role_hint">Por exemplo: verificador de fatos cuidadoso</string>
+    <string name="delete_agent_title">Excluir %1$s?</string>
+
+    <string name="history_empty_title">Nenhuma pergunta ainda</string>
+    <string name="history_empty_body">Suas perguntas e as respostas do conselho aparecerão aqui. Elas ficam salvas só neste celular.</string>
+    <string name="history_failed">falhou</string>
+    <string name="clear_all">Limpar todo o histórico</string>
+    <string name="clear_all_title">Limpar todo o histórico?</string>
+    <string name="clear_all_body">Isso exclui todas as perguntas e respostas salvas neste celular.</string>
+    <string name="history_tip">Dica: toque e segure uma pergunta para excluí-la.</string>
+    <string name="ask_again">Perguntar de novo</string>
+    <string name="delete_question_title">Excluir esta pergunta?</string>
+
+    <string name="err_unknown_provider">Provedor desconhecido</string>
+    <string name="err_timeout">Tempo esgotado aguardando a resposta</string>
+    <string name="err_no_connection">Sem conexão: %1$s</string>
+    <string name="err_unreadable">Não foi possível ler a resposta (%1$s)</string>
+    <string name="err_claude_declined">O Claude se recusou a responder esta</string>
+    <string name="err_chatgpt_declined">O ChatGPT recusou: %1$s</string>
+    <string name="err_gemini_blocked">O Gemini bloqueou a pergunta (%1$s)</string>
+    <string name="err_gemini_declined">O Gemini se recusou a responder esta</string>
+    <string name="err_empty">Resposta vazia</string>
+    <string name="reply_cut_off">[A resposta foi cortada no limite de tamanho]</string>
+    <string name="err_key_refused">Chave não aceita (%1$d)</string>
+    <string name="err_model_not_found">Modelo não encontrado (404)</string>
+    <string name="err_rate_limit">Limite de uso atingido ou sem créditos (429)</string>
+    <string name="err_provider">O provedor teve um erro (%1$d)</string>
+    <string name="err_refused">Solicitação recusada (%1$d)</string>
+    <string name="err_with_detail">%1$s: %2$s</string>
+</resources>

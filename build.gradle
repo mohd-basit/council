@@ -1,0 +1,41 @@
+plugins { id 'com.android.application' version '8.7.3' }
+
+// Google Play bundle: gradle -Pplay bundleRelease (signed with ../keys/play-upload.jks).
+// The owner's phone build still uses ../tools/mkapp.sh, which keeps the com.local id.
+def playFile = new File(rootDir, '../keys/.play-upload.pass')
+def playPass = playFile.exists() ? playFile.text.trim() : null
+
+android {
+    namespace 'com.local.council'
+    compileSdk 36
+    defaultConfig {
+        applicationId 'com.mohdbasit.council'
+        minSdk 26
+        targetSdk 36
+        versionCode 3
+        versionName '1.2'
+    }
+    signingConfigs {
+        upload {
+            storeFile file(playPass ? '../keys/play-upload.jks' : 'missing.jks')
+            storePassword playPass
+            keyAlias 'upload'
+            keyPassword playPass
+        }
+    }
+    buildTypes {
+        release { signingConfig playPass ? signingConfigs.upload : signingConfigs.debug; minifyEnabled false }
+    }
+    sourceSets {
+        main {
+            manifest.srcFile 'AndroidManifest.xml'
+            java.srcDirs = ['src']
+            res.srcDirs = ['res']
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+    lint { checkReleaseBuilds false; abortOnError false }
+}
