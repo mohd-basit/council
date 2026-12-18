@@ -116,6 +116,7 @@ public class CouncilActivity extends Activity {
         head.setOrientation(LinearLayout.VERTICAL);
         head.setPaddingRelative(px(8), px(8), px(20), px(6));
         back = text(getString(R.string.back_to, getString(R.string.app_name)), 16, accent);
+        back.setTextDirection(View.TEXT_DIRECTION_LOCALE);
         back.setGravity(Gravity.CENTER_VERTICAL);
         back.setMinHeight(px(44));
         back.setPaddingRelative(px(8), 0, px(12), 0);
@@ -124,6 +125,7 @@ public class CouncilActivity extends Activity {
         back.setVisibility(View.GONE);
         head.addView(back, new LinearLayout.LayoutParams(-2, -2));
         title = text(getString(R.string.app_name), 30, FG);
+        title.setTextDirection(View.TEXT_DIRECTION_LOCALE);   // a Latin app name still lines up with the language
         title.setPaddingRelative(px(12), px(8), 0, 0);
         title.setTypeface(android.graphics.Typeface.DEFAULT_BOLD);
         head.addView(title, new LinearLayout.LayoutParams(-1, -2));
