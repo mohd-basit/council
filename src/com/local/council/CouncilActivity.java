@@ -1012,7 +1012,7 @@ public class CouncilActivity extends Activity {
     // ---- reporting AI answers (Google Play's generative AI policy) ------------------------------
 
     /** Where reports go: the developer's public contact address (fill in before release). */
-    static final String REPORT_TO = "mohdbasit972@gmail.com";
+    static final String REPORT_TO = "mohdbasit972+apps@gmail.com";
 
     /**
      * Report reasons in English, for the email to the developer and the saved flag. The person picks from
