@@ -1,0 +1,25 @@
+// Generated list of the app's languages (src/i18n/*.json, from the Java app's strings.xml).
+/* eslint-disable */
+export const packs: Record<string, Record<string, string | string[]>> = {
+  'ar': require('./i18n/ar.json'),
+  'bn': require('./i18n/bn.json'),
+  'de': require('./i18n/de.json'),
+  'en': require('./i18n/en.json'),
+  'es': require('./i18n/es.json'),
+  'fr': require('./i18n/fr.json'),
+  'gu': require('./i18n/gu.json'),
+  'hi': require('./i18n/hi.json'),
+  'id': require('./i18n/id.json'),
+  'ja': require('./i18n/ja.json'),
+  'ko': require('./i18n/ko.json'),
+  'mr': require('./i18n/mr.json'),
+  'pa': require('./i18n/pa.json'),
+  'pt': require('./i18n/pt.json'),
+  'ru': require('./i18n/ru.json'),
+  'ta': require('./i18n/ta.json'),
+  'te': require('./i18n/te.json'),
+  'tr': require('./i18n/tr.json'),
+  'ur': require('./i18n/ur.json'),
+  'vi': require('./i18n/vi.json'),
+  'zh': require('./i18n/zh.json'),
+};
