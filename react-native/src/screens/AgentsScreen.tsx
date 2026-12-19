@@ -19,13 +19,12 @@ export function AgentsScreen({ onEdit }: { onEdit: (id: string) => void }) {
 
   return (
     <Screen>
-      <SectionHeader title={t('tab_agents')} />
       <View>
         {agents.map((a, i) => {
           const prob = a.on ? problem(a, c.keys) : null;
           return (
             <ListRow key={a.id} title={a.name}
-              supporting={[a.model || providerName(a.provider), prob].filter(Boolean).join(' · ')}
+              supporting={prob ?? (a.model || providerName(a.provider))}
               leading={<Avatar name={a.name} tone={toneOf(a.provider)} />}
               trailing={<Switch label={a.name} value={a.on} onValueChange={(on) => c.updateAgent(a.id, { on })} />}
               onPress={() => onEdit(a.id)} divider={i < agents.length - 1} />
