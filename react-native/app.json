@@ -55,6 +55,12 @@
             "com.google.android.googlequicksearchbox"
           ]
         }
+      ],
+      [
+        "./plugins/with-play",
+        {
+          "id": "com.mohdbasit.council"
+        }
       ]
     ]
   }
